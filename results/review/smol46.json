@@ -1,0 +1,985 @@
+{
+  "model": "SmolLM2-360M-Instruct-Q4_K_M",
+  "valid": 46,
+  "correct": 23,
+  "total": 46,
+  "cases": [
+    {
+      "input": {
+        "id": "pep634",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Structural pattern matching",
+        "aliases": "match case; structural patterns; match statement; destructure patterns",
+        "passage": "Python 3.10 added a match statement that checks a value against case patterns and binds matching components."
+      },
+      "feature": "Structural pattern matching",
+      "claimed_version": "3.10",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep634",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": true,
+      "seconds": 1.2918
+    },
+    {
+      "input": {
+        "id": "pep634",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Structural pattern matching",
+        "aliases": "match case; structural patterns; match statement; destructure patterns",
+        "passage": "Python 3.10 added a match statement that checks a value against case patterns and binds matching components."
+      },
+      "feature": "Structural pattern matching",
+      "claimed_version": "3.10",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep634",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": false,
+      "seconds": 0.4636
+    },
+    {
+      "input": {
+        "id": "pep604",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Type union operator",
+        "aliases": "pipe union; union types; X or Y annotation; vertical bar union",
+        "passage": "The pipe syntax X or Y, written with a vertical bar, became an alternative to typing.Union in 3.10."
+      },
+      "feature": "Type union operator",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep604",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": true,
+      "seconds": 0.6597
+    },
+    {
+      "input": {
+        "id": "pep604",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Type union operator",
+        "aliases": "pipe union; union types; X or Y annotation; vertical bar union",
+        "passage": "The pipe syntax X or Y, written with a vertical bar, became an alternative to typing.Union in 3.10."
+      },
+      "feature": "Type union operator",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep604",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": false,
+      "seconds": 0.4596
+    },
+    {
+      "input": {
+        "id": "pep618",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Optional length checking in zip",
+        "aliases": "strict zip; zip strict; equal length zip; zip length mismatch",
+        "passage": "Python 3.10 added strict=True to zip, which raises ValueError when the inputs have different lengths."
+      },
+      "feature": "Optional length checking in zip",
+      "claimed_version": "3.10",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep618",
+        "reason": "Python 3.10 added strict_zip to zip, which raises ValueError when the inputs have different lengths."
+      },
+      "correct": true,
+      "seconds": 0.9359
+    },
+    {
+      "input": {
+        "id": "pep618",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Optional length checking in zip",
+        "aliases": "strict zip; zip strict; equal length zip; zip length mismatch",
+        "passage": "Python 3.10 added strict=True to zip, which raises ValueError when the inputs have different lengths."
+      },
+      "feature": "Optional length checking in zip",
+      "claimed_version": "3.10",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep618",
+        "reason": "Python 3.10 added strict_check to zip, which raises ValueError when the inputs have different lengths."
+      },
+      "correct": false,
+      "seconds": 0.7121
+    },
+    {
+      "input": {
+        "id": "pep626",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Precise line numbers for debugging",
+        "aliases": "precise tracing line numbers; co_lines; accurate trace event line numbers",
+        "passage": "Python 3.10 improved tracing line numbers and added the code object method co_lines."
+      },
+      "feature": "Precise line numbers for debugging",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep626",
+        "reason": "Python 3.10 improved tracing line numbers and added the code object method co_lines."
+      },
+      "correct": true,
+      "seconds": 0.8351
+    },
+    {
+      "input": {
+        "id": "pep626",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Precise line numbers for debugging",
+        "aliases": "precise tracing line numbers; co_lines; accurate trace event line numbers",
+        "passage": "Python 3.10 improved tracing line numbers and added the code object method co_lines."
+      },
+      "feature": "Precise line numbers for debugging",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep626",
+        "reason": "Python 3.10 improved tracing line numbers and added the code object method co_lines."
+      },
+      "correct": false,
+      "seconds": 0.6288
+    },
+    {
+      "input": {
+        "id": "pep612",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Parameter specification variables",
+        "aliases": "ParamSpec; typing ParamSpec; decorator callable parameter specification",
+        "passage": "Python 3.10 introduced ParamSpec and Concatenate to preserve callable parameter types in decorators."
+      },
+      "feature": "Parameter specification variables",
+      "claimed_version": "3.10",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep612",
+        "reason": "The claimed version matches the record."
+      },
+      "correct": true,
+      "seconds": 0.649
+    },
+    {
+      "input": {
+        "id": "pep612",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Parameter specification variables",
+        "aliases": "ParamSpec; typing ParamSpec; decorator callable parameter specification",
+        "passage": "Python 3.10 introduced ParamSpec and Concatenate to preserve callable parameter types in decorators."
+      },
+      "feature": "Parameter specification variables",
+      "claimed_version": "3.10",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep612",
+        "reason": "The cited release is 3.10."
+      },
+      "correct": false,
+      "seconds": 0.5951
+    },
+    {
+      "input": {
+        "id": "pep613",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Explicit type aliases",
+        "aliases": "typing TypeAlias; TypeAlias annotation; explicit alias marker",
+        "passage": "Python 3.10 added the TypeAlias annotation to mark an assignment as a type alias."
+      },
+      "feature": "Explicit type aliases",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep613",
+        "reason": "Python 3.10 added the TypeAlias annotation to mark an assignment as a type alias."
+      },
+      "correct": true,
+      "seconds": 0.8654
+    },
+    {
+      "input": {
+        "id": "pep613",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "Explicit type aliases",
+        "aliases": "typing TypeAlias; TypeAlias annotation; explicit alias marker",
+        "passage": "Python 3.10 added the TypeAlias annotation to mark an assignment as a type alias."
+      },
+      "feature": "Explicit type aliases",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep613",
+        "reason": "Python 3.10 added the TypeAlias annotation to mark an assignment as a type alias."
+      },
+      "correct": false,
+      "seconds": 0.6544
+    },
+    {
+      "input": {
+        "id": "pep647",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "User defined type guards",
+        "aliases": "typing TypeGuard; TypeGuard predicates; type narrowing predicate",
+        "passage": "The typing.TypeGuard annotation was introduced in 3.10 to let a user-defined boolean predicate narrow a type."
+      },
+      "feature": "User defined type guards",
+      "claimed_version": "3.10",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep647",
+        "reason": "The claim matches the record."
+      },
+      "correct": true,
+      "seconds": 0.6256
+    },
+    {
+      "input": {
+        "id": "pep647",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "User defined type guards",
+        "aliases": "typing TypeGuard; TypeGuard predicates; type narrowing predicate",
+        "passage": "The typing.TypeGuard annotation was introduced in 3.10 to let a user-defined boolean predicate narrow a type."
+      },
+      "feature": "User defined type guards",
+      "claimed_version": "3.10",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep647",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": false,
+      "seconds": 0.4421
+    },
+    {
+      "input": {
+        "id": "pep597",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "EncodingWarning",
+        "aliases": "default text encoding warning; warn default encoding; encoding warning for open",
+        "passage": "Python 3.10 added an opt-in EncodingWarning when selected text APIs use an implicit default encoding."
+      },
+      "feature": "EncodingWarning",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep597",
+        "reason": "Python 3.10 added an opt-in EncodingWarning when selected text APIs use an implicit default encoding."
+      },
+      "correct": true,
+      "seconds": 0.8722
+    },
+    {
+      "input": {
+        "id": "pep597",
+        "version": "3.10",
+        "kind": "intro",
+        "title": "EncodingWarning",
+        "aliases": "default text encoding warning; warn default encoding; encoding warning for open",
+        "passage": "Python 3.10 added an opt-in EncodingWarning when selected text APIs use an implicit default encoding."
+      },
+      "feature": "EncodingWarning",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep597",
+        "reason": "Python 3.10 added an opt-in EncodingWarning when selected text APIs use an implicit default encoding."
+      },
+      "correct": false,
+      "seconds": 0.6773
+    },
+    {
+      "input": {
+        "id": "pep680",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Standard library TOML reader",
+        "aliases": "tomllib; TOML parser; parse TOML; read TOML configuration files; TOML standard library module",
+        "passage": "Python 3.11 added tomllib to parse TOML files and strings in the standard library."
+      },
+      "feature": "Standard library TOML reader",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep680",
+        "reason": "The claimed version is 3.11."
+      },
+      "correct": true,
+      "seconds": 0.674
+    },
+    {
+      "input": {
+        "id": "pep680",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Standard library TOML reader",
+        "aliases": "tomllib; TOML parser; parse TOML; read TOML configuration files; TOML standard library module",
+        "passage": "Python 3.11 added tomllib to parse TOML files and strings in the standard library."
+      },
+      "feature": "Standard library TOML reader",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep680",
+        "reason": "The claimed version is 3.11."
+      },
+      "correct": false,
+      "seconds": 0.4874
+    },
+    {
+      "input": {
+        "id": "pep657",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Fine grained error locations",
+        "aliases": "traceback expression positions; precise tracebacks; tracebacks highlight expressions",
+        "passage": "Python 3.11 added fine-grained traceback positions to identify the subexpression responsible for an error."
+      },
+      "feature": "Fine grained error locations",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep657",
+        "reason": "The cited release is 3.11."
+      },
+      "correct": true,
+      "seconds": 0.6826
+    },
+    {
+      "input": {
+        "id": "pep657",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Fine grained error locations",
+        "aliases": "traceback expression positions; precise tracebacks; tracebacks highlight expressions",
+        "passage": "Python 3.11 added fine-grained traceback positions to identify the subexpression responsible for an error."
+      },
+      "feature": "Fine grained error locations",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep657",
+        "reason": "Python 3.11 added fine-grained traceback positions to identify the subexpression responsible for an error."
+      },
+      "correct": false,
+      "seconds": 0.746
+    },
+    {
+      "input": {
+        "id": "pep678",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Exception notes",
+        "aliases": "BaseException add_note; add_note; attach explanatory notes to exceptions",
+        "passage": "Python 3.11 added add_note to attach strings to exceptions and show them in tracebacks."
+      },
+      "feature": "Exception notes",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep678",
+        "reason": "Python 3.11 added add_note to attach strings to exceptions and show them in tracebacks."
+      },
+      "correct": true,
+      "seconds": 0.8732
+    },
+    {
+      "input": {
+        "id": "pep678",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Exception notes",
+        "aliases": "BaseException add_note; add_note; attach explanatory notes to exceptions",
+        "passage": "Python 3.11 added add_note to attach strings to exceptions and show them in tracebacks."
+      },
+      "feature": "Exception notes",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep678",
+        "reason": "Python 3.11 added add_note to attach strings to exceptions and show them in tracebacks."
+      },
+      "correct": false,
+      "seconds": 0.6704
+    },
+    {
+      "input": {
+        "id": "pep646",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Variadic generics",
+        "aliases": "TypeVarTuple; variadic type parameters; variadic tuple typing",
+        "passage": "Python 3.11 added TypeVarTuple for generic types parameterized by a variable number of types."
+      },
+      "feature": "Variadic generics",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep646",
+        "reason": "The claimed version is 3.11."
+      },
+      "correct": true,
+      "seconds": 0.6728
+    },
+    {
+      "input": {
+        "id": "pep646",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Variadic generics",
+        "aliases": "TypeVarTuple; variadic type parameters; variadic tuple typing",
+        "passage": "Python 3.11 added TypeVarTuple for generic types parameterized by a variable number of types."
+      },
+      "feature": "Variadic generics",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep646",
+        "reason": "Python 3.11 added TypeVarTuple for generic types parameterized by a variable number of types."
+      },
+      "correct": false,
+      "seconds": 0.7117
+    },
+    {
+      "input": {
+        "id": "pep673",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Typing Self type",
+        "aliases": "typing Self; Self annotation; annotate methods returning their own class",
+        "passage": "Python 3.11 added typing.Self for annotation of a value whose type follows the class or subclass."
+      },
+      "feature": "Typing Self type",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep673",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": true,
+      "seconds": 0.6678
+    },
+    {
+      "input": {
+        "id": "pep673",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Typing Self type",
+        "aliases": "typing Self; Self annotation; annotate methods returning their own class",
+        "passage": "Python 3.11 added typing.Self for annotation of a value whose type follows the class or subclass."
+      },
+      "feature": "Typing Self type",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep673",
+        "reason": "The claim matches the cited release."
+      },
+      "correct": false,
+      "seconds": 0.5166
+    },
+    {
+      "input": {
+        "id": "pep675",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Arbitrary literal string type",
+        "aliases": "LiteralString; typing LiteralString; literal only string annotation",
+        "passage": "Python 3.11 added LiteralString to express strings known statically to come from literals."
+      },
+      "feature": "Arbitrary literal string type",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep675",
+        "reason": "The cited release is 3.11."
+      },
+      "correct": true,
+      "seconds": 0.7741
+    },
+    {
+      "input": {
+        "id": "pep675",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Arbitrary literal string type",
+        "aliases": "LiteralString; typing LiteralString; literal only string annotation",
+        "passage": "Python 3.11 added LiteralString to express strings known statically to come from literals."
+      },
+      "feature": "Arbitrary literal string type",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep675",
+        "reason": "The cited release is 3.11."
+      },
+      "correct": false,
+      "seconds": 0.4965
+    },
+    {
+      "input": {
+        "id": "pep701",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "F string formalization",
+        "aliases": "formal f string grammar; f string grammar; f string parsing; quote reuse in f strings",
+        "passage": "Python 3.12 formally integrated f-strings into the grammar and lifted earlier expression restrictions."
+      },
+      "feature": "F string formalization",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep701",
+        "reason": "Python 3.12 formally integrated f-strings into the grammar and lifted earlier expression restrictions."
+      },
+      "correct": true,
+      "seconds": 0.8247
+    },
+    {
+      "input": {
+        "id": "pep701",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "F string formalization",
+        "aliases": "formal f string grammar; f string grammar; f string parsing; quote reuse in f strings",
+        "passage": "Python 3.12 formally integrated f-strings into the grammar and lifted earlier expression restrictions."
+      },
+      "feature": "F string formalization",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep701",
+        "reason": "Python 3.12 formally integrated f-strings into the grammar and lifted earlier expression restrictions."
+      },
+      "correct": false,
+      "seconds": 0.7042
+    },
+    {
+      "input": {
+        "id": "pep709",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Comprehension inlining",
+        "aliases": "inlined comprehensions; inline comprehension; faster list comprehension bodies",
+        "passage": "Python 3.12 started compiling list, dictionary and set comprehensions inline in the surrounding code."
+      },
+      "feature": "Comprehension inlining",
+      "claimed_version": "3.13",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep709",
+        "reason": "The cited release is 3.12."
+      },
+      "correct": true,
+      "seconds": 0.8655
+    },
+    {
+      "input": {
+        "id": "pep709",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Comprehension inlining",
+        "aliases": "inlined comprehensions; inline comprehension; faster list comprehension bodies",
+        "passage": "Python 3.12 started compiling list, dictionary and set comprehensions inline in the surrounding code."
+      },
+      "feature": "Comprehension inlining",
+      "claimed_version": "3.13",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep709",
+        "reason": "Python 3.12 started compiling list, dictionary and set comprehensions inline in the surrounding code."
+      },
+      "correct": false,
+      "seconds": 0.791
+    },
+    {
+      "input": {
+        "id": "pep684",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Per interpreter GIL",
+        "aliases": "per interpreter lock; separate GIL per subinterpreter; subinterpreter own GIL",
+        "passage": "Python 3.12 introduced support for a separate global interpreter lock for appropriately configured subinterpreters."
+      },
+      "feature": "Per interpreter GIL",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep684",
+        "reason": "Python 3.12 introduced support for a separate global interpreter lock for appropriately configured subinterpreters."
+      },
+      "correct": true,
+      "seconds": 0.8997
+    },
+    {
+      "input": {
+        "id": "pep684",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Per interpreter GIL",
+        "aliases": "per interpreter lock; separate GIL per subinterpreter; subinterpreter own GIL",
+        "passage": "Python 3.12 introduced support for a separate global interpreter lock for appropriately configured subinterpreters."
+      },
+      "feature": "Per interpreter GIL",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep684",
+        "reason": "The cited release is 3.12."
+      },
+      "correct": false,
+      "seconds": 0.5915
+    },
+    {
+      "input": {
+        "id": "pep669",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Low impact monitoring",
+        "aliases": "sys monitoring; sys.monitoring; low overhead execution monitoring",
+        "passage": "Python 3.12 introduced sys.monitoring to support lower-overhead monitoring of Python execution events."
+      },
+      "feature": "Low impact monitoring",
+      "claimed_version": "3.13",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep669",
+        "reason": "Python 3.12 introduced sys.monitoring to support lower-overhead monitoring of Python execution events."
+      },
+      "correct": true,
+      "seconds": 0.9476
+    },
+    {
+      "input": {
+        "id": "pep669",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Low impact monitoring",
+        "aliases": "sys monitoring; sys.monitoring; low overhead execution monitoring",
+        "passage": "Python 3.12 introduced sys.monitoring to support lower-overhead monitoring of Python execution events."
+      },
+      "feature": "Low impact monitoring",
+      "claimed_version": "3.13",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep669",
+        "reason": "Python 3.12 introduced sys.monitoring to support lower-overhead monitoring of Python execution events."
+      },
+      "correct": false,
+      "seconds": 0.773
+    },
+    {
+      "input": {
+        "id": "pep692",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "TypedDict kwargs typing",
+        "aliases": "Unpack TypedDict kwargs; type kwargs with TypedDict; precise keyword argument types",
+        "passage": "Python 3.12 documents use of Unpack with TypedDict to describe the keyword arguments accepted by a function."
+      },
+      "feature": "TypedDict kwargs typing",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep692",
+        "reason": "Python 3.12 documents use of Unpack with TypedDict to describe the keyword arguments accepted by a function."
+      },
+      "correct": true,
+      "seconds": 1.1049
+    },
+    {
+      "input": {
+        "id": "pep692",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "TypedDict kwargs typing",
+        "aliases": "Unpack TypedDict kwargs; type kwargs with TypedDict; precise keyword argument types",
+        "passage": "Python 3.12 documents use of Unpack with TypedDict to describe the keyword arguments accepted by a function."
+      },
+      "feature": "TypedDict kwargs typing",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep692",
+        "reason": "The claim matches the record."
+      },
+      "correct": false,
+      "seconds": 0.6931
+    },
+    {
+      "input": {
+        "id": "pep688",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Python buffer protocol hooks",
+        "aliases": "__buffer__; __release_buffer__; Python level buffer protocol; collections Buffer",
+        "passage": "Python 3.12 added Python-level hooks for implementing the buffer protocol and the Buffer abstract base class."
+      },
+      "feature": "Python buffer protocol hooks",
+      "claimed_version": "3.13",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep688",
+        "reason": "Python 3.12 added Python-level hooks for implementing the buffer protocol and the Buffer abstract base class."
+      },
+      "correct": true,
+      "seconds": 1.3057
+    },
+    {
+      "input": {
+        "id": "pep688",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Python buffer protocol hooks",
+        "aliases": "__buffer__; __release_buffer__; Python level buffer protocol; collections Buffer",
+        "passage": "Python 3.12 added Python-level hooks for implementing the buffer protocol and the Buffer abstract base class."
+      },
+      "feature": "Python buffer protocol hooks",
+      "claimed_version": "3.13",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep688",
+        "reason": "Python 3.12 added Python-level hooks for implementing the buffer protocol and the Buffer abstract base class."
+      },
+      "correct": false,
+      "seconds": 1.0236
+    },
+    {
+      "input": {
+        "id": "pep703",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Experimental free threaded CPython",
+        "aliases": "free threading; free threaded CPython; disable GIL build; optional GIL experimental build",
+        "passage": "Python 3.13 added an experimental free-threaded CPython build that can run with the global interpreter lock disabled."
+      },
+      "feature": "Experimental free threaded CPython",
+      "claimed_version": "3.13",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep703",
+        "reason": "Python 3.13 added an experimental free-threaded CPython build that can run with the global interpreter lock disabled."
+      },
+      "correct": true,
+      "seconds": 1.2237
+    },
+    {
+      "input": {
+        "id": "pep703",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Experimental free threaded CPython",
+        "aliases": "free threading; free threaded CPython; disable GIL build; optional GIL experimental build",
+        "passage": "Python 3.13 added an experimental free-threaded CPython build that can run with the global interpreter lock disabled."
+      },
+      "feature": "Experimental free threaded CPython",
+      "claimed_version": "3.13",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep703",
+        "reason": "Python 3.13 added an experimental free-threaded CPython build that can run with the global interpreter lock disabled."
+      },
+      "correct": false,
+      "seconds": 1.1212
+    },
+    {
+      "input": {
+        "id": "pep744",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Experimental JIT compiler",
+        "aliases": "JIT compiler; experimental JIT; JIT; just in time compiler",
+        "passage": "Python 3.13 added an experimental just-in-time compiler that can be enabled at build time."
+      },
+      "feature": "Experimental JIT compiler",
+      "claimed_version": "3.14",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep744",
+        "reason": "Python 3.13 added an experimental just-in-time compiler that can be enabled at build time."
+      },
+      "correct": true,
+      "seconds": 1.2436
+    },
+    {
+      "input": {
+        "id": "pep744",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Experimental JIT compiler",
+        "aliases": "JIT compiler; experimental JIT; JIT; just in time compiler",
+        "passage": "Python 3.13 added an experimental just-in-time compiler that can be enabled at build time."
+      },
+      "feature": "Experimental JIT compiler",
+      "claimed_version": "3.14",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep744",
+        "reason": "Python 3.13 added an experimental just-in-time compiler that can be enabled at build time."
+      },
+      "correct": false,
+      "seconds": 0.9545
+    },
+    {
+      "input": {
+        "id": "pep667",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Defined locals and frame namespaces",
+        "aliases": "locals semantics; consistent namespace views; frame f_locals proxy; write through frame locals",
+        "passage": "Python 3.13 defined locals behavior in optimized scopes and provided a write-through frame-locals proxy."
+      },
+      "feature": "Defined locals and frame namespaces",
+      "claimed_version": "3.13",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep667",
+        "reason": "The claim matches the record."
+      },
+      "correct": true,
+      "seconds": 0.8317
+    },
+    {
+      "input": {
+        "id": "pep667",
+        "version": "3.13",
+        "kind": "intro",
+        "title": "Defined locals and frame namespaces",
+        "aliases": "locals semantics; consistent namespace views; frame f_locals proxy; write through frame locals",
+        "passage": "Python 3.13 defined locals behavior in optimized scopes and provided a write-through frame-locals proxy."
+      },
+      "feature": "Defined locals and frame namespaces",
+      "claimed_version": "3.13",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep667",
+        "reason": "The claim matches the record."
+      },
+      "correct": false,
+      "seconds": 0.6664
+    }
+  ],
+  "paired_summary": {
+    "model": "SmolLM2-360M-Instruct-Q4_K_M",
+    "correct": 23,
+    "total": 46,
+    "valid": 46,
+    "both_correct": 0,
+    "pairs": 23,
+    "consistent_predictions": 46,
+    "true_positive": 23,
+    "true_negative": 0
+  }
+}

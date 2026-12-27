@@ -1,0 +1,31 @@
+{
+  "unit": "One automated verification request after a warm-up, ten timed repetitions per case.",
+  "scope": "Offline core only. Network, OPA, startup, browser, model and human work excluded.",
+  "dimensions": {
+    "performance": "Correct verdict plus expected evidence, or correct abstention.",
+    "activity": "Recorded retrieval and review stages per request, not developer activity.",
+    "efficiency_and_flow": "Median local verification latency, not developer flow.",
+    "satisfaction_and_well_being": "Unmeasured; no participants.",
+    "communication_and_collaboration": "Unmeasured; no participants."
+  },
+  "measurements": {
+    "full_top1": {
+      "correct_verdict_and_evidence": 63,
+      "cases": 72,
+      "mean_trace_steps": 1.0,
+      "p50_local_ms": 0.03
+    },
+    "full_gated": {
+      "correct_verdict_and_evidence": 70,
+      "cases": 72,
+      "mean_trace_steps": 1.0,
+      "p50_local_ms": 0.653
+    },
+    "corrective": {
+      "correct_verdict_and_evidence": 70,
+      "cases": 72,
+      "mean_trace_steps": 2.61,
+      "p50_local_ms": 0.932
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "baseline": "primary_top1",
+    "win": 31,
+    "loss": 1,
+    "delta_pp": 41.667,
+    "family_bootstrap95_pp": [
+      18.333,
+      59.722
+    ],
+    "mcnemar_p": 1.5366822481155396e-08,
+    "cluster_sign_p": 0.021484375,
+    "mcnemar_p_holm": 4.6100467443466187e-08,
+    "cluster_sign_p_holm": 0.064453125
+  },
+  {
+    "baseline": "full_top1",
+    "win": 9,
+    "loss": 2,
+    "delta_pp": 9.722,
+    "family_bootstrap95_pp": [
+      -6.667,
+      27.083
+    ],
+    "mcnemar_p": 0.0654296875,
+    "cluster_sign_p": 1,
+    "mcnemar_p_holm": 0.130859375,
+    "cluster_sign_p_holm": 1
+  },
+  {
+    "baseline": "full_gated",
+    "win": 0,
+    "loss": 0,
+    "delta_pp": 0.0,
+    "family_bootstrap95_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_p": 1,
+    "cluster_sign_p": 1,
+    "mcnemar_p_holm": 1,
+    "cluster_sign_p_holm": 1
+  }
+]

@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run standard-library unittest suite
+        run: python -m unittest -v
+      - name: Run AST security audit
+        run: python security_audit.py
+      - name: Run pytest with coverage
+        run: python -m pytest -q --cov=api --cov=app --cov=contracts --cov=controls --cov=judge --cov=policy_gate --cov=security_audit --cov=verifier --cov-report=term-missing

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python Release Verifier</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header><p class="course">COM4541 · Project 9</p><h1>Python Release Verifier</h1>
+  <p>Check when a feature first appeared using Python 3.10–3.13 release notes.</p></header>
+  <form id="claim">
+    <label for="feature">Feature <input id="feature" name="feature" required maxlength="160" placeholder="e.g. tomllib" autofocus></label>
+    <label for="version">Claimed version <input id="version" name="version" required pattern="3\.(0|[1-9][0-9]?)" placeholder="3.12" maxlength="4"></label>
+    <label for="mode">Search strategy <select name="mode" id="mode">
+      <option value="corrective">Corrective retrieval</option><option value="full_gated">Full index with evidence check</option>
+      <option value="full_top1">Full index top result</option><option value="primary_top1">Primary index top result</option>
+    </select></label>
+    <button class="submit" type="submit">Verify claim</button>
+  </form>
+  <nav aria-label="Example claims"><button data-feature="tomllib" data-version="3.12">tomllib · 3.12</button>
+    <button data-feature="type parameter syntax" data-version="3.12">type parameters · 3.12</button>
+    <button data-feature="stable JIT compiler" data-version="3.13">stable JIT · 3.13</button></nav>
+  <section id="result" aria-live="polite" hidden>
+    <h2 id="decision"></h2><p id="explanation"></p><p id="links" hidden><a id="source" rel="noopener">Release notes</a> · <a id="pep" rel="noopener">PEP details</a></p>
+    <details id="details"><summary>Retrieval trace</summary><ol id="trace"></ol></details>
+  </section>
+</main>
+</body>
+</html>

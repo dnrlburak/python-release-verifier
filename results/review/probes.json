@@ -1,0 +1,146 @@
+[
+  {
+    "feature": "read a TOML configuration with Python's bundled parser",
+    "version": "3.11",
+    "gold": "pep680",
+    "target": "supported",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "supported",
+      "full_gated": "supported",
+      "corrective": "supported"
+    }
+  },
+  {
+    "feature": "append diagnostic notes to a raised exception",
+    "version": "3.11",
+    "gold": "pep678",
+    "target": "supported",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "supported",
+      "full_gated": "supported",
+      "corrective": "supported"
+    }
+  },
+  {
+    "feature": "mark a subclass implementation as overriding its inherited method",
+    "version": "3.12",
+    "gold": "pep698",
+    "target": "supported",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "refuted",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "declare which individual TypedDict entries may be omitted",
+    "version": "3.11",
+    "gold": "pep655",
+    "target": "supported",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "supported",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "declare a function generic with bracketed type parameters",
+    "version": "3.11",
+    "gold": "pep695",
+    "target": "refuted",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "refuted",
+      "full_gated": "refuted",
+      "corrective": "refuted"
+    }
+  },
+  {
+    "feature": "specify that a return type follows the current subclass",
+    "version": "3.12",
+    "gold": "pep673",
+    "target": "refuted",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "refuted",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "type an arbitrary pack of type variables",
+    "version": "3.12",
+    "gold": "pep646",
+    "target": "refuted",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "refuted",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "annotate a callback parameter specification",
+    "version": "3.11",
+    "gold": "pep612",
+    "target": "refuted",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "refuted",
+      "full_gated": "refuted",
+      "corrective": "refuted"
+    }
+  },
+  {
+    "feature": "write TOML files with tomllib",
+    "version": "3.11",
+    "gold": "",
+    "target": "insufficient_evidence",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "supported",
+      "full_gated": "supported",
+      "corrective": "supported"
+    }
+  },
+  {
+    "feature": "implicit padding of shorter zip iterables",
+    "version": "3.10",
+    "gold": "",
+    "target": "insufficient_evidence",
+    "outputs": {
+      "primary_top1": "supported",
+      "full_top1": "supported",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "enable a stable JIT by default",
+    "version": "3.13",
+    "gold": "",
+    "target": "insufficient_evidence",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "insufficient_evidence",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  },
+  {
+    "feature": "native support for variable declarations in JSON",
+    "version": "3.12",
+    "gold": "",
+    "target": "insufficient_evidence",
+    "outputs": {
+      "primary_top1": "refuted",
+      "full_top1": "refuted",
+      "full_gated": "insufficient_evidence",
+      "corrective": "insufficient_evidence"
+    }
+  }
+]

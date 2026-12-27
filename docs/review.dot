@@ -1,0 +1,17 @@
+digraph api {
+graph [pad=.25 ranksep=.32]
+node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=11 fillcolor="#EDF4FC" color="#376689"]
+edge [fontname="Helvetica" fontsize=10 color="#456375"]
+a[label="POST /api/review  |  FastAPI + typed JSON"]
+b[label="Require model + OPA + corrective mode"]
+c[label="OPA verify permission"]
+d[label="Offline verifier + evidence integrity check"]
+e[label="OPA review permission\nTrusted origin, PEP identifier and verdict"]
+f[label="Local llama.cpp  |  GBNF + few-shot prompt"]
+g[label="Validate schema, record ID and reason"]
+h[label="Original verdict + separate opinion" fillcolor="#DAF4E7"]
+i[label="Abstain  |  No model call" fillcolor="#FFF0D8"]
+j[label="Fail closed  |  403 or 503" fillcolor="#FFE5DB"]
+k[label="Reject invalid review  |  502" fillcolor="#FFE5DB"]
+a->b->c->d;d->i[label="No evidence"];d->e[label="Decisive"];e->f->g->h;e->j;c->j;b->j;g->k;f->k
+}

@@ -1,0 +1,12 @@
+policy/verifier_test.rego:21:
+data.verifier.test_review_rejects_experimental_baseline: PASS (476.398µs)
+policy/verifier_test.rego:5:
+data.verifier.test_verify_allows_documented_mode: PASS (482.306µs)
+policy/verifier_test.rego:9:
+data.verifier.test_default_rejects_unknown_action: PASS (472.992µs)
+policy/verifier_test.rego:17:
+data.verifier.test_review_rejects_untrusted_evidence: PASS (281.412µs)
+policy/verifier_test.rego:13:
+data.verifier.test_review_requires_corrective_and_official_evidence: PASS (1.316883ms)
+--------------------------------------------------------------------------------
+PASS: 5/5

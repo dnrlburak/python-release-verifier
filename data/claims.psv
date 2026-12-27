@@ -1,0 +1,97 @@
+split|id|feature|version|gold|category
+train|d01|match case syntax|3.10|pep634|named
+train|d02|match a value with destructure patterns|3.11|pep634|paraphrase
+train|d03|pipe union annotation|3.10|pep604|named
+train|d04|use a vertical bar to join types|3.11|pep604|paraphrase
+train|d05|strict zip|3.10|pep618|named
+train|d06|check for unequal lengths in zip|3.11|pep618|paraphrase
+train|d07|ExceptionGroup|3.11|pep654|named
+train|d08|handle multiple exceptions together|3.10|pep654|paraphrase
+train|d09|precise error positions in tracebacks|3.11|pep657|paraphrase
+train|d10|fine grained error locations|3.12|pep657|named
+train|d11|formal grammar for f strings|3.12|pep701|paraphrase
+train|d12|f string parsing|3.11|pep701|named
+train|d13|comprehension inlining|3.12|pep709|named
+train|d14|dictionary comprehensions compiled inline|3.11|pep709|paraphrase
+train|d15|free threading|3.13|pep703|named
+train|d16|optional GIL experimental build|3.12|pep703|paraphrase
+train|d17|zip padding mode|3.10||unknown
+train|d18|mandatory type unions|3.10||unknown
+train|d19|automatically retry exceptions|3.11||unknown
+train|d20|f string compile time encryption|3.12||unknown
+train|d21|free threading default runtime setting|3.13||unknown
+train|d22|traceback rendering in PDF|3.11||unknown
+train|d23|Unicode C API removal|3.12||context
+train|d24|a baked potato parser|3.12||unknown
+test|t01|co_lines|3.10|pep626|named
+test|t02|precise tracing line numbers|3.11|pep626|named
+test|t03|more accurate line numbers for trace events|3.10|pep626|paraphrase
+test|t04|ParamSpec|3.10|pep612|named
+test|t05|typing ParamSpec|3.11|pep612|named
+test|t06|preserve callable parameter types in a wrapper decorator|3.10|pep612|paraphrase
+test|t07|TypeAlias annotation|3.10|pep613|named
+test|t08|explicit alias marker|3.12|pep613|named
+test|t09|mark a type alias explicitly|3.10|pep613|paraphrase
+test|t10|TypeGuard|3.10|pep647|named
+test|t11|typing TypeGuard|3.12|pep647|named
+test|t12|narrow a type in a user defined boolean predicate|3.10|pep647|paraphrase
+test|t13|EncodingWarning|3.10|pep597|named
+test|t14|warn default encoding|3.11|pep597|named
+test|t15|warn when text input silently uses the default encoding|3.10|pep597|paraphrase
+test|t16|tomllib|3.11|pep680|named
+test|t17|standard library TOML reader|3.12|pep680|named
+test|t18|load configuration from a TOML file using a built in reader|3.11|pep680|paraphrase
+test|t19|add_note|3.11|pep678|named
+test|t20|BaseException add_note|3.12|pep678|named
+test|t21|attach notes that show up in exception tracebacks|3.11|pep678|paraphrase
+test|t22|TypeVarTuple|3.11|pep646|named
+test|t23|variadic generics|3.12|pep646|named
+test|t24|generic type with a variable number of type arguments|3.11|pep646|paraphrase
+test|t25|Required NotRequired|3.11|pep655|named
+test|t26|TypedDict key requirements|3.10|pep655|named
+test|t27|mark each key in a typed dictionary as mandatory or optional|3.11|pep655|paraphrase
+test|t28|typing Self|3.11|pep673|named
+test|t29|Self annotation|3.10|pep673|named
+test|t30|annotation for a method that returns an instance of its own class|3.11|pep673|paraphrase
+test|t31|LiteralString|3.11|pep675|named
+test|t32|arbitrary literal string type|3.12|pep675|named
+test|t33|a type restricting arguments to strings from literals|3.11|pep675|paraphrase
+test|t34|type parameter syntax|3.12|pep695|named
+test|t35|new generic syntax|3.11|pep695|named
+test|t36|declare generic classes with brackets around type parameters|3.12|pep695|paraphrase
+test|t37|per interpreter GIL|3.12|pep684|named
+test|t38|subinterpreter own GIL|3.13|pep684|named
+test|t39|a separate global interpreter lock for each subinterpreter|3.12|pep684|paraphrase
+test|t40|sys.monitoring|3.12|pep669|named
+test|t41|low impact monitoring|3.11|pep669|named
+test|t42|monitor execution events with lower overhead|3.12|pep669|paraphrase
+test|t43|Unpack TypedDict kwargs|3.12|pep692|named
+test|t44|TypedDict kwargs typing|3.11|pep692|named
+test|t45|use a typed dictionary to describe accepted keyword arguments|3.12|pep692|paraphrase
+test|t46|typing.override|3.12|pep698|named
+test|t47|explicit method override|3.11|pep698|named
+test|t48|decorate a method to tell the checker it replaces a base class method|3.12|pep698|paraphrase
+test|t49|__buffer__|3.12|pep688|named
+test|t50|Python level buffer protocol|3.11|pep688|named
+test|t51|implement buffer protocol hooks in Python itself|3.12|pep688|paraphrase
+test|t52|JIT compiler|3.13|pep744|named
+test|t53|experimental JIT|3.12|pep744|named
+test|t54|an experimental compiler that translates code just in time|3.13|pep744|paraphrase
+test|t55|frame f_locals proxy|3.13|pep667|named
+test|t56|defined locals and frame namespaces|3.12|pep667|named
+test|t57|write through updates to frame local variables|3.13|pep667|paraphrase
+test|t58|TOML editing and writing support in tomllib|3.11||near-miss
+test|t59|stable JIT compiler|3.13||context
+test|t60|JIT enabled by default|3.13||context
+test|t61|global type inference|3.12||out-of-scope
+test|t62|built in YAML reader|3.11||near-miss
+test|t63|structural pattern matching mandatory default arm|3.10||near-miss
+test|t64|older string formatting syntax|3.12||out-of-scope
+test|t65|Unicode C API removal|3.12||context
+test|t66|legacy modules deprecated|3.11||context
+test|t67|free threading extension behavior|3.13||context
+test|t68|automatic override of all methods|3.12||near-miss
+test|t69|locals exported to JSON|3.13||near-miss
+test|t70|integer powers default to floats|3.11||out-of-scope
+test|t71|zip with implicit padding|3.10||near-miss
+test|t72|literal string values check at runtime|3.11||near-miss

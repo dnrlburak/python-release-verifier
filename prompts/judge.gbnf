@@ -1,0 +1,5 @@
+root  ::= "{" ws "\"consistent\"" ws ":" ws boolean ws "," ws "\"evidence_id\"" ws ":" ws evidence ws "," ws "\"reason\"" ws ":" ws reason ws "}" ws
+boolean ::= "true" | "false"
+evidence ::= "\"pep" [0-9]{1,5} "\""
+reason ::= "\"" [a-zA-Z0-9 ,.:'()_+\-/]{1,240} "\""
+ws ::= [ \n\t]*

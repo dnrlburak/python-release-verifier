@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests", "test_project.py"]
+pythonpath = ["."]
+
+[tool.mutmut]
+source_paths = ["controls.py", "policy_gate.py"]
+pytest_add_cli_args_test_selection = ["tests/test_controls.py", "tests/test_policy.py"]
+also_copy = ["contracts.py", "verifier.py", "data"]

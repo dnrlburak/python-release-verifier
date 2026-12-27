@@ -1,0 +1,674 @@
+{
+    "exit_code_by_key": {
+        "policy_gate.x\u01c1PolicyGate\u01c1__init____mutmut_1": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_1": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_2": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_3": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_4": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_5": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_6": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_7": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_8": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_9": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_10": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_11": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_12": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_13": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_14": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_15": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_16": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_17": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_18": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_19": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_20": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_21": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_22": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_23": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_24": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_25": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_26": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_27": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_28": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_29": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_30": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_31": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_32": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_33": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_34": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_35": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_36": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_37": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_38": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_39": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_40": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_41": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_42": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_43": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_44": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_45": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_46": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_47": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_48": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_49": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_50": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_51": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_52": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_53": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_54": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_55": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_56": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_57": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_58": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_59": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_60": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_61": 1,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_62": 1
+    },
+    "hash_by_function_name": {
+        "x\u01c1PolicyGate\u01c1__init__": "b4f04f9212d3",
+        "x\u01c1PolicyGate\u01c1permits": "63c27b9d4045"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_1": 0.393364,
+        "policy_gate.x\u01c1PolicyGate\u01c1__init____mutmut_1": 0.20036,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_2": 0.541639,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_3": 0.565492,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_5": 0.253988,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_4": 0.250072,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_6": 0.278522,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_7": 0.440687,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_11": 0.279048,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_10": 0.334851,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_9": 0.269448,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_8": 0.321722,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_12": 0.233991,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_13": 0.230484,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_14": 0.333866,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_17": 0.268904,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_15": 0.428934,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_16": 0.253869,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_21": 0.349458,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_18": 0.427844,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_19": 0.334411,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_20": 0.167165,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_23": 0.184433,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_22": 0.190615,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_24": 0.282372,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_25": 0.188896,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_26": 0.3397,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_27": 0.26772,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_28": 0.520721,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_30": 0.425392,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_29": 0.335562,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_32": 0.321529,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_31": 0.243236,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_33": 0.263715,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_35": 0.354236,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_34": 0.33105,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_36": 0.353901,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_37": 0.349377,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_38": 0.652011,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_40": 0.383111,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_39": 0.291397,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_42": 0.396651,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_41": 0.399723,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_43": 0.326126,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_44": 0.307685,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_48": 0.239647,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_45": 0.264132,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_47": 0.279103,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_46": 0.193486,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_49": 0.411596,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_50": 0.445805,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_51": 0.486998,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_52": 0.516445,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_53": 0.27038,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_54": 0.479268,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_56": 0.463687,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_57": 0.316459,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_55": 0.276681,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_60": 0.43976,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_58": 0.190371,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_59": 0.382337,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_61": 0.415954,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_62": 0.209772
+    },
+    "estimated_durations_by_key": {
+        "policy_gate.x\u01c1PolicyGate\u01c1__init____mutmut_1": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_1": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_2": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_3": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_4": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_5": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_6": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_7": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_8": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_9": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_10": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_11": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_12": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_13": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_14": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_15": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_16": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_17": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_18": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_19": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_20": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_21": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_22": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_23": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_24": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_25": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_26": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_27": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_28": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_29": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_30": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_31": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_32": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_33": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_34": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_35": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_36": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_37": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_38": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_39": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_40": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_41": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_42": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_43": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_44": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_45": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_46": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_47": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_48": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_49": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_50": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_51": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_52": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_53": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_54": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_55": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_56": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_57": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_58": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_59": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_60": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_61": 0.023451695999028743,
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_62": 0.023451695999028743
+    },
+    "source_span_by_key": {
+        "policy_gate.x\u01c1PolicyGate\u01c1__init____mutmut_1": [
+            16,
+            8,
+            16,
+            36
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_1": [
+            20,
+            12,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_2": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_3": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_4": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_5": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_6": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_7": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_8": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_9": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_10": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_11": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_12": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_13": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_14": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_15": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_16": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_17": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_18": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_19": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_20": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_21": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_22": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_23": [
+            20,
+            28,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_24": [
+            21,
+            33,
+            21,
+            39
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_25": [
+            21,
+            33,
+            21,
+            39
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_26": [
+            21,
+            41,
+            21,
+            56
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_27": [
+            21,
+            41,
+            21,
+            56
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_28": [
+            21,
+            58,
+            21,
+            68
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_29": [
+            21,
+            58,
+            21,
+            68
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_30": [
+            21,
+            70,
+            21,
+            75
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_31": [
+            21,
+            70,
+            21,
+            75
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_32": [
+            22,
+            16,
+            22,
+            24
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_33": [
+            22,
+            16,
+            22,
+            24
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_34": [
+            22,
+            26,
+            22,
+            37
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_35": [
+            22,
+            39,
+            22,
+            60
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_36": [
+            22,
+            39,
+            22,
+            60
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_37": [
+            27,
+            18,
+            27,
+            78
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_38": [
+            27,
+            36,
+            27,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_39": [
+            27,
+            36,
+            27,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_40": [
+            27,
+            36,
+            27,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_41": [
+            29,
+            12,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_42": [
+            29,
+            30,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_43": [
+            29,
+            30,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_44": [
+            29,
+            30,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_45": [
+            29,
+            30,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_46": [
+            29,
+            47,
+            29,
+            93
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_47": [
+            29,
+            67,
+            29,
+            83
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_48": [
+            29,
+            103,
+            29,
+            104
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_49": [
+            31,
+            17,
+            31,
+            45
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_50": [
+            35,
+            11,
+            35,
+            74
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_51": [
+            35,
+            48,
+            35,
+            54
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_52": [
+            35,
+            56,
+            35,
+            63
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_53": [
+            35,
+            56,
+            35,
+            63
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_54": [
+            35,
+            65,
+            35,
+            73
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_55": [
+            35,
+            65,
+            35,
+            73
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_56": [
+            36,
+            18,
+            36,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_57": [
+            36,
+            36,
+            36,
+            76
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_58": [
+            36,
+            36,
+            36,
+            76
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_59": [
+            36,
+            36,
+            36,
+            76
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_60": [
+            37,
+            29,
+            37,
+            40
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_61": [
+            37,
+            33,
+            37,
+            40
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_62": [
+            37,
+            33,
+            37,
+            40
+        ]
+    },
+    "removed_span_by_key": {
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_1": [
+            20,
+            22,
+            25,
+            13
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_2": [
+            21,
+            16,
+            21,
+            31
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_8": [
+            22,
+            26,
+            22,
+            37
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_10": [
+            23,
+            16,
+            23,
+            45
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_11": [
+            23,
+            47,
+            23,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_12": [
+            24,
+            16,
+            24,
+            46
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_13": [
+            21,
+            16,
+            21,
+            31
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_19": [
+            22,
+            26,
+            22,
+            37
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_21": [
+            23,
+            16,
+            23,
+            45
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_22": [
+            23,
+            47,
+            23,
+            77
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_23": [
+            24,
+            16,
+            24,
+            46
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_41": [
+            29,
+            24,
+            29,
+            105
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_42": [
+            29,
+            47,
+            29,
+            93
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_44": [
+            29,
+            47,
+            29,
+            93
+        ],
+        "policy_gate.x\u01c1PolicyGate\u01c1permits__mutmut_46": [
+            29,
+            67,
+            29,
+            92
+        ]
+    }
+}

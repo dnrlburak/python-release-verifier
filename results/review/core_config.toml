@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests", "test_project.py"]
+pythonpath = ["."]
+
+[tool.mutmut]
+source_paths = ["verifier.py"]
+pytest_add_cli_args_test_selection = ["tests/test_core.py"]
+also_copy = ["data"]

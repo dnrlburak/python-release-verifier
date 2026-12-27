@@ -1,0 +1,13 @@
+    controls.x_check_verdict__mutmut_8: survived
+    controls.x_check_verdict__mutmut_9: survived
+    controls.x_check_verdict__mutmut_14: survived
+    controls.x_check_verdict__mutmut_21: survived
+    controls.x_check_verdict__mutmut_22: survived
+    controls.x_check_verdict__mutmut_26: survived
+    controls.x_check_verdict__mutmut_27: survived
+    controls.x_check_verdict__mutmut_39: survived
+    controls.x_check_verdict__mutmut_40: survived
+    controls.x_check_opinion__mutmut_3: survived
+    controls.x_check_opinion__mutmut_4: survived
+    controls.x_check_opinion__mutmut_13: survived
+    controls.x_check_opinion__mutmut_14: survived

@@ -1,0 +1,27 @@
+{
+  "type": "LogisticRegression",
+  "feature_names": [
+    "word_coverage",
+    "word_specificity",
+    "char_similarity",
+    "sequence_similarity",
+    "exact_alias",
+    "qualifier_conflict"
+  ],
+  "weights": [
+    3.323449532540808,
+    3.061785115290372,
+    1.507140601887932,
+    1.135820664447294,
+    0.1725472315487247,
+    -1.1752386577708709
+  ],
+  "intercept": -4.364698772227795,
+  "training_pairs": 360,
+  "training_queries": 24,
+  "training_intro_records": 8,
+  "threshold": 0.55,
+  "high": 0.88,
+  "low": 0.35,
+  "margin": 0.0
+}

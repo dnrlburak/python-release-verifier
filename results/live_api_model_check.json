@@ -1,0 +1,50 @@
+{
+  "verify_status": 200,
+  "review_status": 200,
+  "verify": {
+    "decision": "refuted",
+    "evidence_id": "pep680",
+    "introduction_version": "3.11",
+    "source_url": "https://docs.python.org/3.11/whatsnew/3.11.html",
+    "detail_url": "https://peps.python.org/pep-0680/",
+    "explanation": "Python 3.11 added tomllib to parse TOML files and strings in the standard library.",
+    "route": "primary",
+    "trace": [
+      {
+        "stage": "primary",
+        "retrieved": [
+          "pep680"
+        ],
+        "best": "pep680",
+        "relevance": 0.9921
+      }
+    ]
+  },
+  "review": {
+    "verdict": {
+      "decision": "refuted",
+      "evidence_id": "pep680",
+      "introduction_version": "3.11",
+      "source_url": "https://docs.python.org/3.11/whatsnew/3.11.html",
+      "detail_url": "https://peps.python.org/pep-0680/",
+      "explanation": "Python 3.11 added tomllib to parse TOML files and strings in the standard library.",
+      "route": "primary",
+      "trace": [
+        {
+          "stage": "primary",
+          "retrieved": [
+            "pep680"
+          ],
+          "best": "pep680",
+          "relevance": 0.9921
+        }
+      ]
+    },
+    "judge": {
+      "consistent": true,
+      "evidence_id": "pep680",
+      "reason": "The cited release is 3.11."
+    },
+    "status": "reviewed"
+  }
+}

@@ -1,0 +1,289 @@
+mode,id,category,feature,claimed_version,gold_label,label,gold_evidence,evidence_id,evidence_retrieved,route,latency_ms
+primary_top1,t01,named,co_lines,3.10,supported,supported,pep626,pep626,True,fixed,0.1111
+primary_top1,t02,named,precise tracing line numbers,3.11,refuted,refuted,pep626,pep626,True,fixed,0.0338
+primary_top1,t03,paraphrase,more accurate line numbers for trace events,3.10,supported,supported,pep626,pep626,True,fixed,0.0292
+primary_top1,t04,named,ParamSpec,3.10,supported,supported,pep612,pep612,True,fixed,0.0191
+primary_top1,t05,named,typing ParamSpec,3.11,refuted,refuted,pep612,pep612,True,fixed,0.0236
+primary_top1,t06,paraphrase,preserve callable parameter types in a wrapper decorator,3.10,supported,supported,pep612,pep612,True,fixed,0.0301
+primary_top1,t07,named,TypeAlias annotation,3.10,supported,supported,pep613,pep613,True,fixed,0.0214
+primary_top1,t08,named,explicit alias marker,3.12,refuted,refuted,pep613,pep613,True,fixed,0.0207
+primary_top1,t09,paraphrase,mark a type alias explicitly,3.10,supported,supported,pep613,pep613,True,fixed,0.0246
+primary_top1,t10,named,TypeGuard,3.10,supported,supported,pep647,pep647,True,fixed,0.036
+primary_top1,t11,named,typing TypeGuard,3.12,refuted,refuted,pep647,pep647,True,fixed,0.0215
+primary_top1,t12,paraphrase,narrow a type in a user defined boolean predicate,3.10,supported,supported,pep647,pep647,True,fixed,0.0276
+primary_top1,t13,named,EncodingWarning,3.10,supported,supported,pep597,pep597,True,fixed,0.0172
+primary_top1,t14,named,warn default encoding,3.11,refuted,refuted,pep597,pep597,True,fixed,0.0193
+primary_top1,t15,paraphrase,warn when text input silently uses the default encoding,3.10,supported,supported,pep597,pep597,True,fixed,0.0249
+primary_top1,t16,named,tomllib,3.11,supported,supported,pep680,pep680,True,fixed,0.0167
+primary_top1,t17,named,standard library TOML reader,3.12,refuted,refuted,pep680,pep680,True,fixed,0.0217
+primary_top1,t18,paraphrase,load configuration from a TOML file using a built in reader,3.11,supported,supported,pep680,pep680,True,fixed,0.0238
+primary_top1,t19,named,add_note,3.11,supported,supported,pep678,pep678,True,fixed,0.0177
+primary_top1,t20,named,BaseException add_note,3.12,refuted,refuted,pep678,pep678,True,fixed,0.0192
+primary_top1,t21,paraphrase,attach notes that show up in exception tracebacks,3.11,supported,supported,pep678,pep678,True,fixed,0.0251
+primary_top1,t22,named,TypeVarTuple,3.11,supported,supported,pep646,pep646,True,fixed,0.0167
+primary_top1,t23,named,variadic generics,3.12,refuted,refuted,pep646,pep646,True,fixed,0.0181
+primary_top1,t24,paraphrase,generic type with a variable number of type arguments,3.11,supported,supported,pep646,pep646,True,fixed,0.0305
+primary_top1,t25,named,Required NotRequired,3.11,supported,supported,pep655,pep655,True,fixed,0.0185
+primary_top1,t26,named,TypedDict key requirements,3.10,refuted,refuted,pep655,pep655,True,fixed,0.0188
+primary_top1,t27,paraphrase,mark each key in a typed dictionary as mandatory or optional,3.11,supported,supported,pep655,pep655,True,fixed,0.0264
+primary_top1,t28,named,typing Self,3.11,supported,supported,pep673,pep673,True,fixed,0.0207
+primary_top1,t29,named,Self annotation,3.10,refuted,refuted,pep673,pep673,True,fixed,0.0201
+primary_top1,t30,paraphrase,annotation for a method that returns an instance of its own class,3.11,supported,supported,pep673,pep673,True,fixed,0.0463
+primary_top1,t31,named,LiteralString,3.11,supported,supported,pep675,pep675,True,fixed,0.0179
+primary_top1,t32,named,arbitrary literal string type,3.12,refuted,refuted,pep675,pep675,True,fixed,0.0251
+primary_top1,t33,paraphrase,a type restricting arguments to strings from literals,3.11,supported,supported,pep675,pep675,True,fixed,0.0266
+primary_top1,t34,named,type parameter syntax,3.12,supported,refuted,pep695,pep612,False,fixed,0.0227
+primary_top1,t35,named,new generic syntax,3.11,refuted,supported,pep695,pep646,False,fixed,0.0193
+primary_top1,t36,paraphrase,declare generic classes with brackets around type parameters,3.12,supported,refuted,pep695,pep646,False,fixed,0.0267
+primary_top1,t37,named,per interpreter GIL,3.12,supported,refuted,pep684,pep655,False,fixed,0.0195
+primary_top1,t38,named,subinterpreter own GIL,3.13,refuted,insufficient_evidence,pep684,,False,fixed,0.018
+primary_top1,t39,paraphrase,a separate global interpreter lock for each subinterpreter,3.12,supported,insufficient_evidence,pep684,,False,fixed,0.0215
+primary_top1,t40,named,sys.monitoring,3.12,supported,insufficient_evidence,pep669,,False,fixed,0.0167
+primary_top1,t41,named,low impact monitoring,3.11,refuted,insufficient_evidence,pep669,,False,fixed,0.0173
+primary_top1,t42,paraphrase,monitor execution events with lower overhead,3.12,supported,refuted,pep669,pep626,False,fixed,0.0219
+primary_top1,t43,named,Unpack TypedDict kwargs,3.12,supported,refuted,pep692,pep655,False,fixed,0.0189
+primary_top1,t44,named,TypedDict kwargs typing,3.11,refuted,supported,pep692,pep655,False,fixed,0.0223
+primary_top1,t45,paraphrase,use a typed dictionary to describe accepted keyword arguments,3.12,supported,insufficient_evidence,pep692,,False,fixed,0.0231
+primary_top1,t46,named,typing.override,3.12,supported,refuted,pep698,pep673,False,fixed,0.0206
+primary_top1,t47,named,explicit method override,3.11,refuted,refuted,pep698,pep613,False,fixed,0.0197
+primary_top1,t48,paraphrase,decorate a method to tell the checker it replaces a base class method,3.12,supported,refuted,pep698,pep673,False,fixed,0.0256
+primary_top1,t49,named,__buffer__,3.12,supported,insufficient_evidence,pep688,,False,fixed,0.0157
+primary_top1,t50,named,Python level buffer protocol,3.11,refuted,supported,pep688,pep646,False,fixed,0.0255
+primary_top1,t51,paraphrase,implement buffer protocol hooks in Python itself,3.12,supported,refuted,pep688,pep646,False,fixed,0.0277
+primary_top1,t52,named,JIT compiler,3.13,supported,insufficient_evidence,pep744,,False,fixed,0.0167
+primary_top1,t53,named,experimental JIT,3.12,refuted,insufficient_evidence,pep744,,False,fixed,0.0162
+primary_top1,t54,paraphrase,an experimental compiler that translates code just in time,3.13,supported,refuted,pep744,pep626,False,fixed,0.0232
+primary_top1,t55,named,frame f_locals proxy,3.13,supported,insufficient_evidence,pep667,,False,fixed,0.0188
+primary_top1,t56,named,defined locals and frame namespaces,3.12,refuted,refuted,pep667,pep647,False,fixed,0.0202
+primary_top1,t57,paraphrase,write through updates to frame local variables,3.13,supported,refuted,pep667,pep612,False,fixed,0.0229
+primary_top1,t58,near-miss,TOML editing and writing support in tomllib,3.11,insufficient_evidence,supported,,pep680,False,fixed,0.0213
+primary_top1,t59,context,stable JIT compiler,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0171
+primary_top1,t60,context,JIT enabled by default,3.13,insufficient_evidence,refuted,,pep597,False,fixed,0.0188
+primary_top1,t61,out-of-scope,global type inference,3.12,insufficient_evidence,refuted,,pep647,False,fixed,0.0212
+primary_top1,t62,near-miss,built in YAML reader,3.11,insufficient_evidence,supported,,pep680,False,fixed,0.0182
+primary_top1,t63,near-miss,structural pattern matching mandatory default arm,3.10,insufficient_evidence,supported,,pep634,False,fixed,0.0227
+primary_top1,t64,out-of-scope,older string formatting syntax,3.12,insufficient_evidence,refuted,,pep675,False,fixed,0.0212
+primary_top1,t65,context,Unicode C API removal,3.12,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0187
+primary_top1,t66,context,legacy modules deprecated,3.11,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0195
+primary_top1,t67,context,free threading extension behavior,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0181
+primary_top1,t68,near-miss,automatic override of all methods,3.12,insufficient_evidence,refuted,,pep673,False,fixed,0.0199
+primary_top1,t69,near-miss,locals exported to JSON,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0178
+primary_top1,t70,out-of-scope,integer powers default to floats,3.11,insufficient_evidence,refuted,,pep597,False,fixed,0.0201
+primary_top1,t71,near-miss,zip with implicit padding,3.10,insufficient_evidence,supported,,pep618,False,fixed,0.0192
+primary_top1,t72,near-miss,literal string values check at runtime,3.11,insufficient_evidence,supported,,pep675,False,fixed,0.0241
+full_top1,t01,named,co_lines,3.10,supported,supported,pep626,pep626,True,fixed,0.0417
+full_top1,t02,named,precise tracing line numbers,3.11,refuted,refuted,pep626,pep626,True,fixed,0.0385
+full_top1,t03,paraphrase,more accurate line numbers for trace events,3.10,supported,supported,pep626,pep626,True,fixed,0.039
+full_top1,t04,named,ParamSpec,3.10,supported,supported,pep612,pep612,True,fixed,0.0291
+full_top1,t05,named,typing ParamSpec,3.11,refuted,refuted,pep612,pep612,True,fixed,0.0371
+full_top1,t06,paraphrase,preserve callable parameter types in a wrapper decorator,3.10,supported,supported,pep612,pep612,True,fixed,0.0445
+full_top1,t07,named,TypeAlias annotation,3.10,supported,supported,pep613,pep613,True,fixed,0.0338
+full_top1,t08,named,explicit alias marker,3.12,refuted,refuted,pep613,pep613,True,fixed,0.0336
+full_top1,t09,paraphrase,mark a type alias explicitly,3.10,supported,supported,pep613,pep613,True,fixed,0.0382
+full_top1,t10,named,TypeGuard,3.10,supported,supported,pep647,pep647,True,fixed,0.0286
+full_top1,t11,named,typing TypeGuard,3.12,refuted,refuted,pep647,pep647,True,fixed,0.0346
+full_top1,t12,paraphrase,narrow a type in a user defined boolean predicate,3.10,supported,supported,pep647,pep647,True,fixed,0.0425
+full_top1,t13,named,EncodingWarning,3.10,supported,supported,pep597,pep597,True,fixed,0.0283
+full_top1,t14,named,warn default encoding,3.11,refuted,refuted,pep597,pep597,True,fixed,0.0318
+full_top1,t15,paraphrase,warn when text input silently uses the default encoding,3.10,supported,supported,pep597,pep597,True,fixed,0.0394
+full_top1,t16,named,tomllib,3.11,supported,supported,pep680,pep680,True,fixed,0.0288
+full_top1,t17,named,standard library TOML reader,3.12,refuted,refuted,pep680,pep680,True,fixed,0.0342
+full_top1,t18,paraphrase,load configuration from a TOML file using a built in reader,3.11,supported,supported,pep680,pep680,True,fixed,0.0377
+full_top1,t19,named,add_note,3.11,supported,supported,pep678,pep678,True,fixed,0.0319
+full_top1,t20,named,BaseException add_note,3.12,refuted,refuted,pep678,pep678,True,fixed,0.0333
+full_top1,t21,paraphrase,attach notes that show up in exception tracebacks,3.11,supported,supported,pep678,pep678,True,fixed,0.0415
+full_top1,t22,named,TypeVarTuple,3.11,supported,supported,pep646,pep646,True,fixed,0.0291
+full_top1,t23,named,variadic generics,3.12,refuted,refuted,pep646,pep646,True,fixed,0.0307
+full_top1,t24,paraphrase,generic type with a variable number of type arguments,3.11,supported,supported,pep646,pep646,True,fixed,0.0791
+full_top1,t25,named,Required NotRequired,3.11,supported,supported,pep655,pep655,True,fixed,0.0311
+full_top1,t26,named,TypedDict key requirements,3.10,refuted,refuted,pep655,pep655,True,fixed,0.0321
+full_top1,t27,paraphrase,mark each key in a typed dictionary as mandatory or optional,3.11,supported,supported,pep655,pep655,True,fixed,0.0412
+full_top1,t28,named,typing Self,3.11,supported,supported,pep673,pep673,True,fixed,0.0336
+full_top1,t29,named,Self annotation,3.10,refuted,refuted,pep673,pep673,True,fixed,0.0355
+full_top1,t30,paraphrase,annotation for a method that returns an instance of its own class,3.11,supported,supported,pep673,pep673,True,fixed,0.0402
+full_top1,t31,named,LiteralString,3.11,supported,supported,pep675,pep675,True,fixed,0.0279
+full_top1,t32,named,arbitrary literal string type,3.12,refuted,refuted,pep675,pep675,True,fixed,0.0397
+full_top1,t33,paraphrase,a type restricting arguments to strings from literals,3.11,supported,supported,pep675,pep675,True,fixed,0.0409
+full_top1,t34,named,type parameter syntax,3.12,supported,supported,pep695,pep695,True,fixed,0.0361
+full_top1,t35,named,new generic syntax,3.11,refuted,refuted,pep695,pep695,True,fixed,0.0324
+full_top1,t36,paraphrase,declare generic classes with brackets around type parameters,3.12,supported,supported,pep695,pep695,True,fixed,0.0433
+full_top1,t37,named,per interpreter GIL,3.12,supported,supported,pep684,pep684,True,fixed,0.0326
+full_top1,t38,named,subinterpreter own GIL,3.13,refuted,refuted,pep684,pep684,True,fixed,0.0299
+full_top1,t39,paraphrase,a separate global interpreter lock for each subinterpreter,3.12,supported,supported,pep684,pep684,True,fixed,0.0389
+full_top1,t40,named,sys.monitoring,3.12,supported,supported,pep669,pep669,True,fixed,0.0302
+full_top1,t41,named,low impact monitoring,3.11,refuted,refuted,pep669,pep669,True,fixed,0.0309
+full_top1,t42,paraphrase,monitor execution events with lower overhead,3.12,supported,supported,pep669,pep669,True,fixed,0.0364
+full_top1,t43,named,Unpack TypedDict kwargs,3.12,supported,supported,pep692,pep692,True,fixed,0.0315
+full_top1,t44,named,TypedDict kwargs typing,3.11,refuted,refuted,pep692,pep692,True,fixed,0.0362
+full_top1,t45,paraphrase,use a typed dictionary to describe accepted keyword arguments,3.12,supported,supported,pep692,pep692,True,fixed,0.0437
+full_top1,t46,named,typing.override,3.12,supported,supported,pep698,pep698,True,fixed,0.0347
+full_top1,t47,named,explicit method override,3.11,refuted,refuted,pep698,pep698,True,fixed,0.0328
+full_top1,t48,paraphrase,decorate a method to tell the checker it replaces a base class method,3.12,supported,supported,pep698,pep698,True,fixed,0.0428
+full_top1,t49,named,__buffer__,3.12,supported,supported,pep688,pep688,True,fixed,0.0304
+full_top1,t50,named,Python level buffer protocol,3.11,refuted,refuted,pep688,pep688,True,fixed,0.0732
+full_top1,t51,paraphrase,implement buffer protocol hooks in Python itself,3.12,supported,supported,pep688,pep688,True,fixed,0.0481
+full_top1,t52,named,JIT compiler,3.13,supported,supported,pep744,pep744,True,fixed,0.0303
+full_top1,t53,named,experimental JIT,3.12,refuted,refuted,pep744,pep744,True,fixed,0.0301
+full_top1,t54,paraphrase,an experimental compiler that translates code just in time,3.13,supported,supported,pep744,pep744,True,fixed,0.0393
+full_top1,t55,named,frame f_locals proxy,3.13,supported,supported,pep667,pep667,True,fixed,0.0356
+full_top1,t56,named,defined locals and frame namespaces,3.12,refuted,refuted,pep667,pep667,True,fixed,0.0342
+full_top1,t57,paraphrase,write through updates to frame local variables,3.13,supported,supported,pep667,pep667,True,fixed,0.0379
+full_top1,t58,near-miss,TOML editing and writing support in tomllib,3.11,insufficient_evidence,supported,,pep680,False,fixed,0.0332
+full_top1,t59,context,stable JIT compiler,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0308
+full_top1,t60,context,JIT enabled by default,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0336
+full_top1,t61,out-of-scope,global type inference,3.12,insufficient_evidence,supported,,pep684,False,fixed,0.0489
+full_top1,t62,near-miss,built in YAML reader,3.11,insufficient_evidence,supported,,pep680,False,fixed,0.0318
+full_top1,t63,near-miss,structural pattern matching mandatory default arm,3.10,insufficient_evidence,supported,,pep634,False,fixed,0.0376
+full_top1,t64,out-of-scope,older string formatting syntax,3.12,insufficient_evidence,supported,,pep695,False,fixed,0.0355
+full_top1,t65,context,Unicode C API removal,3.12,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0333
+full_top1,t66,context,legacy modules deprecated,3.11,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0325
+full_top1,t67,context,free threading extension behavior,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0339
+full_top1,t68,near-miss,automatic override of all methods,3.12,insufficient_evidence,supported,,pep698,False,fixed,0.0326
+full_top1,t69,near-miss,locals exported to JSON,3.13,insufficient_evidence,insufficient_evidence,,,False,fixed,0.0311
+full_top1,t70,out-of-scope,integer powers default to floats,3.11,insufficient_evidence,refuted,,pep597,False,fixed,0.0338
+full_top1,t71,near-miss,zip with implicit padding,3.10,insufficient_evidence,supported,,pep618,False,fixed,0.0347
+full_top1,t72,near-miss,literal string values check at runtime,3.11,insufficient_evidence,supported,,pep675,False,fixed,0.0387
+full_gated,t01,named,co_lines,3.10,supported,supported,pep626,pep626,True,full,0.2734
+full_gated,t02,named,precise tracing line numbers,3.11,refuted,refuted,pep626,pep626,True,full,0.839
+full_gated,t03,paraphrase,more accurate line numbers for trace events,3.10,supported,supported,pep626,pep626,True,full,0.6738
+full_gated,t04,named,ParamSpec,3.10,supported,supported,pep612,pep612,True,full,0.1654
+full_gated,t05,named,typing ParamSpec,3.11,refuted,refuted,pep612,pep612,True,full,0.7585
+full_gated,t06,paraphrase,preserve callable parameter types in a wrapper decorator,3.10,supported,supported,pep612,pep612,True,full,1.4395
+full_gated,t07,named,TypeAlias annotation,3.10,supported,supported,pep613,pep613,True,full,0.8428
+full_gated,t08,named,explicit alias marker,3.12,refuted,refuted,pep613,pep613,True,full,0.7669
+full_gated,t09,paraphrase,mark a type alias explicitly,3.10,supported,supported,pep613,pep613,True,full,1.1158
+full_gated,t10,named,TypeGuard,3.10,supported,supported,pep647,pep647,True,full,0.2209
+full_gated,t11,named,typing TypeGuard,3.12,refuted,refuted,pep647,pep647,True,full,0.6643
+full_gated,t12,paraphrase,narrow a type in a user defined boolean predicate,3.10,supported,supported,pep647,pep647,True,full,1.8326
+full_gated,t13,named,EncodingWarning,3.10,supported,supported,pep597,pep597,True,full,0.1875
+full_gated,t14,named,warn default encoding,3.11,refuted,refuted,pep597,pep597,True,full,0.39
+full_gated,t15,paraphrase,warn when text input silently uses the default encoding,3.10,supported,supported,pep597,pep597,True,full,0.8688
+full_gated,t16,named,tomllib,3.11,supported,supported,pep680,pep680,True,full,0.2049
+full_gated,t17,named,standard library TOML reader,3.12,refuted,refuted,pep680,pep680,True,full,0.4376
+full_gated,t18,paraphrase,load configuration from a TOML file using a built in reader,3.11,supported,supported,pep680,pep680,True,full,0.7268
+full_gated,t19,named,add_note,3.11,supported,supported,pep678,pep678,True,full,0.578
+full_gated,t20,named,BaseException add_note,3.12,refuted,refuted,pep678,pep678,True,full,0.8222
+full_gated,t21,paraphrase,attach notes that show up in exception tracebacks,3.11,supported,supported,pep678,pep678,True,full,1.3942
+full_gated,t22,named,TypeVarTuple,3.11,supported,supported,pep646,pep646,True,full,0.1791
+full_gated,t23,named,variadic generics,3.12,refuted,refuted,pep646,pep646,True,full,0.3342
+full_gated,t24,paraphrase,generic type with a variable number of type arguments,3.11,supported,supported,pep646,pep646,True,full,1.585
+full_gated,t25,named,Required NotRequired,3.11,supported,supported,pep655,pep655,True,full,0.2397
+full_gated,t26,named,TypedDict key requirements,3.10,refuted,refuted,pep655,pep655,True,full,0.3673
+full_gated,t27,paraphrase,mark each key in a typed dictionary as mandatory or optional,3.11,supported,insufficient_evidence,pep655,,True,full,1.4921
+full_gated,t28,named,typing Self,3.11,supported,supported,pep673,pep673,True,full,0.6175
+full_gated,t29,named,Self annotation,3.10,refuted,refuted,pep673,pep673,True,full,0.6626
+full_gated,t30,paraphrase,annotation for a method that returns an instance of its own class,3.11,supported,supported,pep673,pep673,True,full,1.5443
+full_gated,t31,named,LiteralString,3.11,supported,supported,pep675,pep675,True,full,0.1736
+full_gated,t32,named,arbitrary literal string type,3.12,refuted,refuted,pep675,pep675,True,full,0.8968
+full_gated,t33,paraphrase,a type restricting arguments to strings from literals,3.11,supported,supported,pep675,pep675,True,full,2.2574
+full_gated,t34,named,type parameter syntax,3.12,supported,supported,pep695,pep695,True,full,0.8442
+full_gated,t35,named,new generic syntax,3.11,refuted,refuted,pep695,pep695,True,full,0.6638
+full_gated,t36,paraphrase,declare generic classes with brackets around type parameters,3.12,supported,supported,pep695,pep695,True,full,1.2287
+full_gated,t37,named,per interpreter GIL,3.12,supported,supported,pep684,pep684,True,full,0.7366
+full_gated,t38,named,subinterpreter own GIL,3.13,refuted,refuted,pep684,pep684,True,full,0.5578
+full_gated,t39,paraphrase,a separate global interpreter lock for each subinterpreter,3.12,supported,supported,pep684,pep684,True,full,1.084
+full_gated,t40,named,sys.monitoring,3.12,supported,supported,pep669,pep669,True,full,0.1785
+full_gated,t41,named,low impact monitoring,3.11,refuted,refuted,pep669,pep669,True,full,0.2087
+full_gated,t42,paraphrase,monitor execution events with lower overhead,3.12,supported,supported,pep669,pep669,True,full,0.5378
+full_gated,t43,named,Unpack TypedDict kwargs,3.12,supported,supported,pep692,pep692,True,full,0.3669
+full_gated,t44,named,TypedDict kwargs typing,3.11,refuted,refuted,pep692,pep692,True,full,0.7026
+full_gated,t45,paraphrase,use a typed dictionary to describe accepted keyword arguments,3.12,supported,supported,pep692,pep692,True,full,1.6218
+full_gated,t46,named,typing.override,3.12,supported,supported,pep698,pep698,True,full,0.8056
+full_gated,t47,named,explicit method override,3.11,refuted,refuted,pep698,pep698,True,full,0.6655
+full_gated,t48,paraphrase,decorate a method to tell the checker it replaces a base class method,3.12,supported,insufficient_evidence,pep698,,True,full,1.5447
+full_gated,t49,named,__buffer__,3.12,supported,supported,pep688,pep688,True,full,0.2514
+full_gated,t50,named,Python level buffer protocol,3.11,refuted,refuted,pep688,pep688,True,full,0.8319
+full_gated,t51,paraphrase,implement buffer protocol hooks in Python itself,3.12,supported,supported,pep688,pep688,True,full,1.1687
+full_gated,t52,named,JIT compiler,3.13,supported,supported,pep744,pep744,True,full,0.285
+full_gated,t53,named,experimental JIT,3.12,refuted,refuted,pep744,pep744,True,full,0.4459
+full_gated,t54,paraphrase,an experimental compiler that translates code just in time,3.13,supported,supported,pep744,pep744,True,full,1.4983
+full_gated,t55,named,frame f_locals proxy,3.13,supported,supported,pep667,pep667,True,full,0.7043
+full_gated,t56,named,defined locals and frame namespaces,3.12,refuted,refuted,pep667,pep667,True,full,0.6742
+full_gated,t57,paraphrase,write through updates to frame local variables,3.13,supported,supported,pep667,pep667,True,full,0.9913
+full_gated,t58,near-miss,TOML editing and writing support in tomllib,3.11,insufficient_evidence,insufficient_evidence,,,False,full,0.3555
+full_gated,t59,context,stable JIT compiler,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0708
+full_gated,t60,context,JIT enabled by default,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0692
+full_gated,t61,out-of-scope,global type inference,3.12,insufficient_evidence,insufficient_evidence,,,False,full,0.9098
+full_gated,t62,near-miss,built in YAML reader,3.11,insufficient_evidence,insufficient_evidence,,,False,full,0.2571
+full_gated,t63,near-miss,structural pattern matching mandatory default arm,3.10,insufficient_evidence,insufficient_evidence,,,False,full,0.7313
+full_gated,t64,out-of-scope,older string formatting syntax,3.12,insufficient_evidence,insufficient_evidence,,,False,full,0.9414
+full_gated,t65,context,Unicode C API removal,3.12,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0493
+full_gated,t66,context,legacy modules deprecated,3.11,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0407
+full_gated,t67,context,free threading extension behavior,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0639
+full_gated,t68,near-miss,automatic override of all methods,3.12,insufficient_evidence,insufficient_evidence,,,False,full,0.6511
+full_gated,t69,near-miss,locals exported to JSON,3.13,insufficient_evidence,insufficient_evidence,,,False,full,0.4267
+full_gated,t70,out-of-scope,integer powers default to floats,3.11,insufficient_evidence,insufficient_evidence,,,False,full,0.451
+full_gated,t71,near-miss,zip with implicit padding,3.10,insufficient_evidence,insufficient_evidence,,,False,full,0.3766
+full_gated,t72,near-miss,literal string values check at runtime,3.11,insufficient_evidence,insufficient_evidence,,,False,full,1.0948
+corrective,t01,named,co_lines,3.10,supported,supported,pep626,pep626,True,primary,0.2047
+corrective,t02,named,precise tracing line numbers,3.11,refuted,refuted,pep626,pep626,True,primary,0.561
+corrective,t03,paraphrase,more accurate line numbers for trace events,3.10,supported,supported,pep626,pep626,True,primary,0.4757
+corrective,t04,named,ParamSpec,3.10,supported,supported,pep612,pep612,True,primary,0.1494
+corrective,t05,named,typing ParamSpec,3.11,refuted,refuted,pep612,pep612,True,primary,0.6476
+corrective,t06,paraphrase,preserve callable parameter types in a wrapper decorator,3.10,supported,supported,pep612,pep612,True,corrective,4.7892
+corrective,t07,named,TypeAlias annotation,3.10,supported,supported,pep613,pep613,True,primary,0.7722
+corrective,t08,named,explicit alias marker,3.12,refuted,refuted,pep613,pep613,True,primary,0.3417
+corrective,t09,paraphrase,mark a type alias explicitly,3.10,supported,supported,pep613,pep613,True,corrective,2.941
+corrective,t10,named,TypeGuard,3.10,supported,supported,pep647,pep647,True,primary,0.1593
+corrective,t11,named,typing TypeGuard,3.12,refuted,refuted,pep647,pep647,True,primary,0.6506
+corrective,t12,paraphrase,narrow a type in a user defined boolean predicate,3.10,supported,supported,pep647,pep647,True,primary,1.1579
+corrective,t13,named,EncodingWarning,3.10,supported,supported,pep597,pep597,True,primary,0.1615
+corrective,t14,named,warn default encoding,3.11,refuted,refuted,pep597,pep597,True,primary,0.1897
+corrective,t15,paraphrase,warn when text input silently uses the default encoding,3.10,supported,supported,pep597,pep597,True,corrective,1.488
+corrective,t16,named,tomllib,3.11,supported,supported,pep680,pep680,True,primary,0.1798
+corrective,t17,named,standard library TOML reader,3.12,refuted,refuted,pep680,pep680,True,primary,0.4441
+corrective,t18,paraphrase,load configuration from a TOML file using a built in reader,3.11,supported,supported,pep680,pep680,True,corrective,1.3245
+corrective,t19,named,add_note,3.11,supported,supported,pep678,pep678,True,primary,0.2401
+corrective,t20,named,BaseException add_note,3.12,refuted,refuted,pep678,pep678,True,primary,0.2186
+corrective,t21,paraphrase,attach notes that show up in exception tracebacks,3.11,supported,supported,pep678,pep678,True,primary,0.642
+corrective,t22,named,TypeVarTuple,3.11,supported,supported,pep646,pep646,True,primary,0.228
+corrective,t23,named,variadic generics,3.12,refuted,refuted,pep646,pep646,True,primary,0.2352
+corrective,t24,paraphrase,generic type with a variable number of type arguments,3.11,supported,supported,pep646,pep646,True,corrective,4.6731
+corrective,t25,named,Required NotRequired,3.11,supported,supported,pep655,pep655,True,primary,0.2417
+corrective,t26,named,TypedDict key requirements,3.10,refuted,refuted,pep655,pep655,True,primary,0.2042
+corrective,t27,paraphrase,mark each key in a typed dictionary as mandatory or optional,3.11,supported,insufficient_evidence,pep655,,True,corrective,3.5229
+corrective,t28,named,typing Self,3.11,supported,supported,pep673,pep673,True,primary,0.6442
+corrective,t29,named,Self annotation,3.10,refuted,refuted,pep673,pep673,True,primary,0.9271
+corrective,t30,paraphrase,annotation for a method that returns an instance of its own class,3.11,supported,supported,pep673,pep673,True,corrective,4.2072
+corrective,t31,named,LiteralString,3.11,supported,supported,pep675,pep675,True,primary,0.1694
+corrective,t32,named,arbitrary literal string type,3.12,refuted,refuted,pep675,pep675,True,primary,0.96
+corrective,t33,paraphrase,a type restricting arguments to strings from literals,3.11,supported,supported,pep675,pep675,True,corrective,5.7444
+corrective,t34,named,type parameter syntax,3.12,supported,supported,pep695,pep695,True,corrective,2.5075
+corrective,t35,named,new generic syntax,3.11,refuted,refuted,pep695,pep695,True,corrective,1.6124
+corrective,t36,paraphrase,declare generic classes with brackets around type parameters,3.12,supported,supported,pep695,pep695,True,corrective,3.813
+corrective,t37,named,per interpreter GIL,3.12,supported,supported,pep684,pep684,True,corrective,1.503
+corrective,t38,named,subinterpreter own GIL,3.13,refuted,refuted,pep684,pep684,True,corrective,1.0529
+corrective,t39,paraphrase,a separate global interpreter lock for each subinterpreter,3.12,supported,supported,pep684,pep684,True,corrective,1.8828
+corrective,t40,named,sys.monitoring,3.12,supported,supported,pep669,pep669,True,corrective,0.3002
+corrective,t41,named,low impact monitoring,3.11,refuted,refuted,pep669,pep669,True,corrective,0.3013
+corrective,t42,paraphrase,monitor execution events with lower overhead,3.12,supported,supported,pep669,pep669,True,corrective,1.2445
+corrective,t43,named,Unpack TypedDict kwargs,3.12,supported,supported,pep692,pep692,True,corrective,0.9134
+corrective,t44,named,TypedDict kwargs typing,3.11,refuted,refuted,pep692,pep692,True,corrective,3.1123
+corrective,t45,paraphrase,use a typed dictionary to describe accepted keyword arguments,3.12,supported,supported,pep692,pep692,True,corrective,3.6955
+corrective,t46,named,typing.override,3.12,supported,supported,pep698,pep698,True,corrective,1.971
+corrective,t47,named,explicit method override,3.11,refuted,refuted,pep698,pep698,True,corrective,1.6955
+corrective,t48,paraphrase,decorate a method to tell the checker it replaces a base class method,3.12,supported,insufficient_evidence,pep698,,True,corrective,3.2336
+corrective,t49,named,__buffer__,3.12,supported,supported,pep688,pep688,True,corrective,0.4221
+corrective,t50,named,Python level buffer protocol,3.11,refuted,refuted,pep688,pep688,True,corrective,4.3275
+corrective,t51,paraphrase,implement buffer protocol hooks in Python itself,3.12,supported,supported,pep688,pep688,True,corrective,6.1273
+corrective,t52,named,JIT compiler,3.13,supported,supported,pep744,pep744,True,corrective,0.6438
+corrective,t53,named,experimental JIT,3.12,refuted,refuted,pep744,pep744,True,corrective,0.8488
+corrective,t54,paraphrase,an experimental compiler that translates code just in time,3.13,supported,supported,pep744,pep744,True,corrective,3.5493
+corrective,t55,named,frame f_locals proxy,3.13,supported,supported,pep667,pep667,True,corrective,1.4327
+corrective,t56,named,defined locals and frame namespaces,3.12,refuted,refuted,pep667,pep667,True,corrective,1.5387
+corrective,t57,paraphrase,write through updates to frame local variables,3.13,supported,supported,pep667,pep667,True,corrective,2.3967
+corrective,t58,near-miss,TOML editing and writing support in tomllib,3.11,insufficient_evidence,insufficient_evidence,,,False,corrective,1.0226
+corrective,t59,context,stable JIT compiler,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0595
+corrective,t60,context,JIT enabled by default,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0565
+corrective,t61,out-of-scope,global type inference,3.12,insufficient_evidence,insufficient_evidence,,,False,corrective,4.0574
+corrective,t62,near-miss,built in YAML reader,3.11,insufficient_evidence,insufficient_evidence,,,False,corrective,0.6944
+corrective,t63,near-miss,structural pattern matching mandatory default arm,3.10,insufficient_evidence,insufficient_evidence,,,False,corrective,1.7833
+corrective,t64,out-of-scope,older string formatting syntax,3.12,insufficient_evidence,insufficient_evidence,,,False,corrective,3.8304
+corrective,t65,context,Unicode C API removal,3.12,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0383
+corrective,t66,context,legacy modules deprecated,3.11,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.029
+corrective,t67,context,free threading extension behavior,3.13,insufficient_evidence,insufficient_evidence,,,False,scope_check,0.0495
+corrective,t68,near-miss,automatic override of all methods,3.12,insufficient_evidence,insufficient_evidence,,,False,corrective,1.9901
+corrective,t69,near-miss,locals exported to JSON,3.13,insufficient_evidence,insufficient_evidence,,,False,corrective,0.817
+corrective,t70,out-of-scope,integer powers default to floats,3.11,insufficient_evidence,insufficient_evidence,,,False,corrective,0.9413
+corrective,t71,near-miss,zip with implicit padding,3.10,insufficient_evidence,insufficient_evidence,,,False,corrective,1.1312
+corrective,t72,near-miss,literal string values check at runtime,3.11,insufficient_evidence,insufficient_evidence,,,False,corrective,4.3701

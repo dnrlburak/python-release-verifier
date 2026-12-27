@@ -1,0 +1,71 @@
+{
+  "corpus_records": 34,
+  "training_queries": 24,
+  "training_families": 8,
+  "holdout_families": 19,
+  "holdout_queries": 72,
+  "python": "3.12.14",
+  "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "modes": {
+    "primary_top1": {
+      "cases": 72,
+      "label_correct": 40,
+      "grounded_correct": 38,
+      "macro_f1": 0.515,
+      "decisive": 58,
+      "correct_citations": 33,
+      "answerable": 57,
+      "gold_retrieved": 33,
+      "insufficient_gold": 15,
+      "false_decisive": 10,
+      "fallback": 0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.039
+    },
+    "full_top1": {
+      "cases": 72,
+      "label_correct": 63,
+      "grounded_correct": 63,
+      "macro_f1": 0.8168,
+      "decisive": 66,
+      "correct_citations": 57,
+      "answerable": 57,
+      "gold_retrieved": 57,
+      "insufficient_gold": 15,
+      "false_decisive": 9,
+      "fallback": 0,
+      "p50_ms": 0.032,
+      "p95_ms": 0.051
+    },
+    "full_gated": {
+      "cases": 72,
+      "label_correct": 69,
+      "grounded_correct": 69,
+      "macro_f1": 0.9544,
+      "decisive": 56,
+      "correct_citations": 55,
+      "answerable": 57,
+      "gold_retrieved": 57,
+      "insufficient_gold": 15,
+      "false_decisive": 1,
+      "fallback": 0,
+      "p50_ms": 0.638,
+      "p95_ms": 1.531
+    },
+    "corrective": {
+      "cases": 72,
+      "label_correct": 69,
+      "grounded_correct": 69,
+      "macro_f1": 0.9544,
+      "decisive": 56,
+      "correct_citations": 55,
+      "answerable": 57,
+      "gold_retrieved": 57,
+      "insufficient_gold": 15,
+      "false_decisive": 1,
+      "fallback": 47,
+      "p50_ms": 1.059,
+      "p95_ms": 5.115
+    }
+  }
+}

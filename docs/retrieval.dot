@@ -1,0 +1,14 @@
+digraph route {
+graph [bgcolor="white" pad=.25 nodesep=.3 ranksep=.32]
+node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=11 fillcolor="#EDF4FC" color="#376689"]
+edge [fontname="Helvetica" fontsize=10 color="#456375"]
+a[label="Corrective mode  |  Feature + claimed version"]
+b[label="Primary BM25 index  |  Python 3.10–3.11"]
+c[label="Exact context-only alias?" shape=diamond]
+d[label="Score introduction candidates\nSix features + logistic regression"]
+e[label="Rewrite once  |  Up to eight content words"]
+f[label="Search Python 3.12–3.13\nMerge by record ID and rescore"]
+g[label="Compare claim with introduction version\nSupported or refuted" fillcolor="#DAF4E7"]
+h[label="Insufficient evidence\nNo citation" fillcolor="#FFF0D8"]
+a->b->c;c->h[label="Yes"];c->d[label="No"];d->g[label="Score ≥ 0.88"];d->e[label="Score < 0.35"];d->f[label="0.35 to < 0.88"];e->f;f->g[label="Score ≥ 0.55"];f->h[label="Lower or absent"]
+}

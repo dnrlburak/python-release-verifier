@@ -1,0 +1,1709 @@
+[
+  {
+    "threshold": 0.55,
+    "group": "regression",
+    "n": 72,
+    "correct": 70,
+    "grounded": 70,
+    "false_decisive": 0,
+    "errors": [
+      {
+        "feature": "mark each key in a typed dictionary as mandatory or optional",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618",
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          }
+        ]
+      },
+      {
+        "feature": "decorate a method to tell the checker it replaces a base class method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep673",
+              "pep626",
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.55,
+    "group": "probes",
+    "n": 12,
+    "correct": 7,
+    "grounded": 7,
+    "false_decisive": 1,
+    "errors": [
+      {
+        "feature": "mark a subclass implementation as overriding its inherited method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626",
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          }
+        ]
+      },
+      {
+        "feature": "declare which individual TypedDict entries may be omitted",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep692",
+            "relevance": 0.0916
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep618",
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          }
+        ]
+      },
+      {
+        "feature": "specify that a return type follows the current subclass",
+        "expected": "refuted",
+        "target": "pep673",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep673",
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep604"
+            ],
+            "best": "pep673",
+            "relevance": 0.4026
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.1453
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep673",
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep604",
+              "pep695",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep673",
+            "relevance": 0.4026
+          }
+        ]
+      },
+      {
+        "feature": "type an arbitrary pack of type variables",
+        "expected": "refuted",
+        "target": "pep646",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2174
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613",
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          }
+        ]
+      },
+      {
+        "feature": "write TOML files with tomllib",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.8913
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.4,
+    "group": "regression",
+    "n": 72,
+    "correct": 70,
+    "grounded": 70,
+    "false_decisive": 0,
+    "errors": [
+      {
+        "feature": "mark each key in a typed dictionary as mandatory or optional",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618",
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          }
+        ]
+      },
+      {
+        "feature": "decorate a method to tell the checker it replaces a base class method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep673",
+              "pep626",
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.4,
+    "group": "probes",
+    "n": 12,
+    "correct": 9,
+    "grounded": 8,
+    "false_decisive": 1,
+    "errors": [
+      {
+        "feature": "mark a subclass implementation as overriding its inherited method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626",
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          }
+        ]
+      },
+      {
+        "feature": "declare which individual TypedDict entries may be omitted",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep692",
+            "relevance": 0.0916
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep618",
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          }
+        ]
+      },
+      {
+        "feature": "type an arbitrary pack of type variables",
+        "expected": "refuted",
+        "target": "pep646",
+        "decision": "refuted",
+        "record": "pep675",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2174
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613",
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          }
+        ]
+      },
+      {
+        "feature": "write TOML files with tomllib",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.8913
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.3,
+    "group": "regression",
+    "n": 72,
+    "correct": 70,
+    "grounded": 70,
+    "false_decisive": 0,
+    "errors": [
+      {
+        "feature": "mark each key in a typed dictionary as mandatory or optional",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618",
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          }
+        ]
+      },
+      {
+        "feature": "decorate a method to tell the checker it replaces a base class method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep673",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.1944
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep673",
+              "pep626",
+              "pep698",
+              "pep688"
+            ],
+            "best": "pep698",
+            "relevance": 0.2852
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.3,
+    "group": "probes",
+    "n": 12,
+    "correct": 9,
+    "grounded": 8,
+    "false_decisive": 1,
+    "errors": [
+      {
+        "feature": "mark a subclass implementation as overriding its inherited method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626",
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          }
+        ]
+      },
+      {
+        "feature": "declare which individual TypedDict entries may be omitted",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep618"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep692",
+            "relevance": 0.0916
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep618",
+              "pep692",
+              "context701",
+              "pep744"
+            ],
+            "best": "pep655",
+            "relevance": 0.1514
+          }
+        ]
+      },
+      {
+        "feature": "type an arbitrary pack of type variables",
+        "expected": "refuted",
+        "target": "pep646",
+        "decision": "refuted",
+        "record": "pep675",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2174
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613",
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          }
+        ]
+      },
+      {
+        "feature": "write TOML files with tomllib",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.8913
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.15,
+    "group": "regression",
+    "n": 72,
+    "correct": 67,
+    "grounded": 67,
+    "false_decisive": 4,
+    "errors": [
+      {
+        "feature": "mark each key in a typed dictionary as mandatory or optional",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618",
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          }
+        ]
+      },
+      {
+        "feature": "global type inference",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep695",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604"
+            ],
+            "best": "pep604",
+            "relevance": 0.2597
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604"
+            ],
+            "best": "pep604",
+            "relevance": 0.2597
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "pep692",
+              "pep684",
+              "pep703",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2665
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604",
+              "pep695",
+              "pep692",
+              "pep684",
+              "pep703",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2665
+          }
+        ]
+      },
+      {
+        "feature": "built in YAML reader",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          }
+        ]
+      },
+      {
+        "feature": "older string formatting syntax",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep701",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680"
+            ],
+            "best": "pep675",
+            "relevance": 0.1242
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680"
+            ],
+            "best": "pep675",
+            "relevance": 0.1242
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "pep701",
+              "context701"
+            ],
+            "best": "pep701",
+            "relevance": 0.1995
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680",
+              "pep695",
+              "pep701",
+              "context701"
+            ],
+            "best": "pep701",
+            "relevance": 0.1995
+          }
+        ]
+      },
+      {
+        "feature": "locals exported to JSON",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep667",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "context667",
+              "pep667"
+            ],
+            "best": "pep667",
+            "relevance": 0.2954
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "context667",
+              "pep667"
+            ],
+            "best": "pep667",
+            "relevance": 0.2954
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.15,
+    "group": "probes",
+    "n": 12,
+    "correct": 10,
+    "grounded": 9,
+    "false_decisive": 1,
+    "errors": [
+      {
+        "feature": "mark a subclass implementation as overriding its inherited method",
+        "expected": "supported",
+        "target": "pep698",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626"
+            ],
+            "best": "pep673",
+            "relevance": 0.0883
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep613",
+              "pep673",
+              "pep655",
+              "pep626",
+              "pep698",
+              "context744"
+            ],
+            "best": "pep698",
+            "relevance": 0.0955
+          }
+        ]
+      },
+      {
+        "feature": "type an arbitrary pack of type variables",
+        "expected": "refuted",
+        "target": "pep646",
+        "decision": "refuted",
+        "record": "pep675",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2174
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613",
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          }
+        ]
+      },
+      {
+        "feature": "write TOML files with tomllib",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.8913
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.09,
+    "group": "regression",
+    "n": 72,
+    "correct": 66,
+    "grounded": 66,
+    "false_decisive": 5,
+    "errors": [
+      {
+        "feature": "mark each key in a typed dictionary as mandatory or optional",
+        "expected": "supported",
+        "target": "pep655",
+        "decision": "insufficient_evidence",
+        "record": null,
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep655",
+              "pep613",
+              "pep618",
+              "pep709",
+              "pep703"
+            ],
+            "best": null,
+            "relevance": null
+          }
+        ]
+      },
+      {
+        "feature": "global type inference",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep695",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604"
+            ],
+            "best": "pep604",
+            "relevance": 0.2597
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604"
+            ],
+            "best": "pep604",
+            "relevance": 0.2597
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "pep692",
+              "pep684",
+              "pep703",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2665
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep647",
+              "pep646",
+              "pep613",
+              "pep673",
+              "pep604",
+              "pep695",
+              "pep692",
+              "pep684",
+              "pep703",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2665
+          }
+        ]
+      },
+      {
+        "feature": "built in YAML reader",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.1585
+          }
+        ]
+      },
+      {
+        "feature": "older string formatting syntax",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep701",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680"
+            ],
+            "best": "pep675",
+            "relevance": 0.1242
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680"
+            ],
+            "best": "pep675",
+            "relevance": 0.1242
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "pep701",
+              "context701"
+            ],
+            "best": "pep701",
+            "relevance": 0.1995
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep654",
+              "pep604",
+              "pep678",
+              "pep680",
+              "pep695",
+              "pep701",
+              "context701"
+            ],
+            "best": "pep701",
+            "relevance": 0.1995
+          }
+        ]
+      },
+      {
+        "feature": "locals exported to JSON",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep667",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "context667",
+              "pep667"
+            ],
+            "best": "pep667",
+            "relevance": 0.2954
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "context667",
+              "pep667"
+            ],
+            "best": "pep667",
+            "relevance": 0.2954
+          }
+        ]
+      },
+      {
+        "feature": "integer powers default to floats",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "refuted",
+        "record": "pep597",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep597"
+            ],
+            "best": "pep597",
+            "relevance": 0.1412
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep597"
+            ],
+            "best": "pep597",
+            "relevance": 0.1412
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "context744"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep597",
+              "context744"
+            ],
+            "best": "pep597",
+            "relevance": 0.1412
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "threshold": 0.09,
+    "group": "probes",
+    "n": 12,
+    "correct": 10,
+    "grounded": 9,
+    "false_decisive": 2,
+    "errors": [
+      {
+        "feature": "type an arbitrary pack of type variables",
+        "expected": "refuted",
+        "target": "pep646",
+        "decision": "refuted",
+        "record": "pep675",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep695",
+            "relevance": 0.2174
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep675",
+              "pep612",
+              "pep646",
+              "pep647",
+              "pep613",
+              "pep695",
+              "context667",
+              "pep692",
+              "pep698"
+            ],
+            "best": "pep675",
+            "relevance": 0.4414
+          }
+        ]
+      },
+      {
+        "feature": "write TOML files with tomllib",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "supported",
+        "record": "pep680",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep680"
+            ],
+            "best": "pep680",
+            "relevance": 0.8913
+          }
+        ]
+      },
+      {
+        "feature": "native support for variable declarations in JSON",
+        "expected": "insufficient_evidence",
+        "target": "",
+        "decision": "refuted",
+        "record": "pep612",
+        "trace": [
+          {
+            "stage": "primary",
+            "retrieved": [
+              "pep612",
+              "pep655",
+              "pep646"
+            ],
+            "best": "pep612",
+            "relevance": 0.1427
+          },
+          {
+            "stage": "rewrite",
+            "retrieved": [
+              "pep612",
+              "pep655",
+              "pep646"
+            ],
+            "best": "pep612",
+            "relevance": 0.1427
+          },
+          {
+            "stage": "secondary",
+            "retrieved": [
+              "context667"
+            ],
+            "best": null,
+            "relevance": null
+          },
+          {
+            "stage": "verification",
+            "retrieved": [
+              "pep612",
+              "pep655",
+              "pep646",
+              "context667"
+            ],
+            "best": "pep612",
+            "relevance": 0.1427
+          }
+        ]
+      }
+    ]
+  }
+]

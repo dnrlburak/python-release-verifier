@@ -1,0 +1,25 @@
+import pytest
+from verifier import Verifier, rows, MODES, gold_label, terms, words, trigrams
+v=Verifier()
+def test_four_modes():
+    for mode in MODES:
+        r=v.verify('tomllib','3.11',mode)
+        assert (r.decision,r.evidence_id,r.introduction_version)==('supported','pep680','3.11')
+        assert v.verify('tomllib','3.10',mode).decision=='refuted'
+def test_secondary():
+    r=v.verify('override decorator','3.12')
+    assert r.decision=='supported' and r.evidence_id=='pep698'
+    assert r.route=='corrective'
+def test_invalid():
+    for f,version in [('','3.11'),('x'*161,'3.11'),('!','3.11'),('abc','2.7'),('abc','3.111'),('a','3.01')]:
+        with pytest.raises(ValueError):
+            v.verify(f,version)
+    with pytest.raises(ValueError):
+        v.verify('a','3.11','not_a_mode')
+def test_absent():
+    r=v.verify('xyznonexistent','3.12')
+    assert r.decision=='insufficient_evidence' and r.evidence_id is None
+    assert [x['stage'] for x in r.trace][:3]==['primary','rewrite','secondary']
+def test_labels():
+    for version,gold,expected in [('3.11','pep680','supported'),('3.12','pep680','refuted'),('3.11','','insufficient_evidence')]:
+        assert gold_label(dict(version=version,gold=gold),v.records)==expected

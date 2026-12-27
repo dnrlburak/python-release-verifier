@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+mutants/
+.mutmut-cache
+
+# Local runs & configuration
+rerun/
+.env
+.env.*
+!.env.example
+
+# Editor & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

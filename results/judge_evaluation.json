@@ -1,0 +1,176 @@
+{
+  "model": "SmolLM2-360M-Instruct Q4_K_M / llama.cpp b12590",
+  "valid": 8,
+  "correct": 4,
+  "total": 8,
+  "cases": [
+    {
+      "input": {
+        "id": "pep655",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "TypedDict key requirements",
+        "aliases": "Required NotRequired; mark optional TypedDict fields; per key TypedDict optionality",
+        "passage": "Python 3.11 added Required and NotRequired markers for individual keys in TypedDict declarations."
+      },
+      "feature": "typed dict required and not required",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep655",
+        "reason": "The claimed version matches the record."
+      },
+      "correct": true,
+      "seconds": 1.9805
+    },
+    {
+      "input": {
+        "id": "pep655",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "TypedDict key requirements",
+        "aliases": "Required NotRequired; mark optional TypedDict fields; per key TypedDict optionality",
+        "passage": "Python 3.11 added Required and NotRequired markers for individual keys in TypedDict declarations."
+      },
+      "feature": "typed dict required and not required",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep655",
+        "reason": "The claimed version is 3.11."
+      },
+      "correct": false,
+      "seconds": 0.7347
+    },
+    {
+      "input": {
+        "id": "pep695",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Type parameter syntax",
+        "aliases": "generic type parameters; bracket syntax for generic functions; type statement; new generic syntax",
+        "passage": "Python 3.12 added bracketed type parameter lists for generic classes and functions and a type alias statement."
+      },
+      "feature": "type parameter syntax",
+      "claimed_version": "3.11",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep695",
+        "reason": "Python 3.12 added bracketed type parameter lists for generic classes and functions and a type alias statement."
+      },
+      "correct": true,
+      "seconds": 1.2746
+    },
+    {
+      "input": {
+        "id": "pep695",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Type parameter syntax",
+        "aliases": "generic type parameters; bracket syntax for generic functions; type statement; new generic syntax",
+        "passage": "Python 3.12 added bracketed type parameter lists for generic classes and functions and a type alias statement."
+      },
+      "feature": "type parameter syntax",
+      "claimed_version": "3.11",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep695",
+        "reason": "Python 3.12 added bracketed type parameter lists for generic classes and functions and a type alias statement."
+      },
+      "correct": false,
+      "seconds": 1.0659
+    },
+    {
+      "input": {
+        "id": "pep698",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Override decorator",
+        "aliases": "typing override; explicit method override; override annotation decorator",
+        "passage": "Python 3.12 added typing.override so type checkers can verify that a method overrides a base-class member."
+      },
+      "feature": "override decorator",
+      "claimed_version": "3.12",
+      "proposed": "supported",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep698",
+        "reason": "Python 3.12 added typing.override so type checkers can verify that a method overrides a base-class member."
+      },
+      "correct": true,
+      "seconds": 1.3708
+    },
+    {
+      "input": {
+        "id": "pep698",
+        "version": "3.12",
+        "kind": "intro",
+        "title": "Override decorator",
+        "aliases": "typing override; explicit method override; override annotation decorator",
+        "passage": "Python 3.12 added typing.override so type checkers can verify that a method overrides a base-class member."
+      },
+      "feature": "override decorator",
+      "claimed_version": "3.12",
+      "proposed": "refuted",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep698",
+        "reason": "Python 3.12 added typing.override so type checkers can verify that a method overrides a base-class member."
+      },
+      "correct": false,
+      "seconds": 1.1556
+    },
+    {
+      "input": {
+        "id": "pep654",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Exception groups",
+        "aliases": "ExceptionGroup; except star; handle multiple exceptions together",
+        "passage": "Python 3.11 introduced ExceptionGroup and except-star syntax for raising and handling groups of exceptions."
+      },
+      "feature": "exception groups",
+      "claimed_version": "3.10",
+      "proposed": "refuted",
+      "expected_consistency": true,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep654",
+        "reason": "The cited release is 3.11."
+      },
+      "correct": true,
+      "seconds": 1.1455
+    },
+    {
+      "input": {
+        "id": "pep654",
+        "version": "3.11",
+        "kind": "intro",
+        "title": "Exception groups",
+        "aliases": "ExceptionGroup; except star; handle multiple exceptions together",
+        "passage": "Python 3.11 introduced ExceptionGroup and except-star syntax for raising and handling groups of exceptions."
+      },
+      "feature": "exception groups",
+      "claimed_version": "3.10",
+      "proposed": "supported",
+      "expected_consistency": false,
+      "opinion": {
+        "consistent": true,
+        "evidence_id": "pep654",
+        "reason": "Python 3.11 introduced ExceptionGroup and except-star syntax for raising and handling groups of exceptions."
+      },
+      "correct": false,
+      "seconds": 1.1137
+    }
+  ]
+}
